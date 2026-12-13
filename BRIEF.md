@@ -1,7 +1,7 @@
 # Brief: a private application platform across Azure and AWS
 
 **For:** central IT (network), security, identity.
-**From:** application development. A proposal, not yet reviewed by anyone in the organisation.
+**From:** application development; drafted by one engineer, sponsor to be named. A proposal, not yet reviewed by anyone in the organisation.
 **Asking for:** agreement to a lab phase, and answers to three questions.
 **Full design:** [ARCHITECTURE.md](ARCHITECTURE.md). Section numbers below (§) point into it.
 
@@ -9,13 +9,13 @@
 
 ## The request
 
-Application teams want one private platform to deploy to: AKS first, reached only from the corporate network through the F5 and Infoblox estate, with PostgreSQL replicated between regions, and with routine changes to an application's entry made by pull request and not by ticket.
+This proposes one private platform for application teams to deploy to: AKS first, reached only from the corporate network through the F5 and Infoblox estate, with PostgreSQL replicated between regions, and with routine changes to an application's entry made by pull request and not by ticket.
 
-**It starts in one cloud.** The first two phases are Azure only, in two regions. Adding AWS is a later and separate decision (decision 1 in the design). Nobody has yet stated a requirement that justifies two clouds, and the design says so.
+**It starts in one cloud.** The first two phases serve from Azure only, in two regions. Adding AWS is a later and separate decision (decision 1 in the design), and AWS is prepared alongside only if that decision has been made. Nobody has yet stated a requirement that justifies two clouds, and the design says so.
 
-**We are asking for a lab phase only** (phase 0a, §17): nineteen tests in sandbox accounts and on lab devices, each with a pass condition and a fallback written before it runs. It makes no purchase beyond trial licences. It changes nothing in production, with one exception that is identity's to grant: a sign-in pilot for a named group (§11.4).
+**We are asking for a lab phase only** (phase 0a, §17): nineteen tests in sandbox accounts and on lab devices, each with a pass condition and a fallback written before it runs. It makes no purchase beyond trial licences. It touches no production workload and no production device. Some tests need test objects in live shared systems: test users and groups in the directory, a test zone at Cloudflare, test repositories in GitHub. Three need their owner's explicit agreement and do not run without it: the sign-in pilot for a named group (§11.4), and two that change a tenant-wide or enterprise-wide setting (L18, L19, §17.2).
 
-**Agreeing to the lab phase agrees to none of the changes in the tables below.** The lab phase tests whether they are worth asking for. They are listed so that you can see where this leads before you spend time on it.
+**Agreeing to the lab phase agrees to none of the changes in the tables below, except the identity pilot, which is identity's to grant separately.** The lab phase tests whether they are worth asking for. They are listed so that you can see where this leads before you spend time on it.
 
 Much of this describes your systems from the outside. Where it is wrong about how they work today, that is the first thing we need to hear.
 
@@ -33,9 +33,9 @@ None of these is decided by the lab phase. The last column says when each would 
 
 | # | Change | Why | What you keep | Decided |
 |---|---|---|---|---|
-| 1 | **Application teams change their own entry by pull request.** A team edits a small file: hostname, regions, whether it writes. A pipeline renders the BIG-IP and DNS objects and applies them (§5.2, §5.3) | So that a routine change does not need a ticket | The pipeline's policy cannot change without your approval. Teams are not given a device credential. The pipeline is designed to refuse any name, pool member or address outside the team's own company. Every change is in Git and in the device audit log | After lab tests L7 and L8 |
+| 1 | **Application teams change their own entry by pull request.** A team edits a small file: hostname, regions, whether it writes. A pipeline renders the BIG-IP and DNS objects and applies them (§5.2, §5.3) | So that a routine change does not need a ticket | The pipeline's policy cannot change without your approval. Teams are not given a device credential. The pipeline's runner is: it holds an Administrator credential for each device, one runner per company per region, operated by the platform team (§5.3). That runner is therefore fully trusted on its three devices, and accepting that is the main thing this row asks of you. The pipeline is designed to refuse any name, pool member or address outside the team's own company. Every change is in Git and in the device audit log | After lab tests L7 and L8 |
 | 2 | **One steering credential, on a runner you own.** Region steering is global on either engine, so no company's pipeline holds the credential. Company pipelines hand your runner the rendered objects (§4.8) | Steering is the one place where both companies' automation meets | The credential, the runner, and the check that refuses anything outside the requesting company's zone and addresses | With the steering engine |
-| 3 | **A region-steering engine.** F5 BIG-IP DNS is not licensed. The design proposes proving Infoblox DTC first and buying F5 DNS only if DTC fails (§4.8) | DTC adds no new product and may already be licensed | The choice | After lab test L4 (design decision 3) |
+| 3 | **A region-steering engine.** F5 BIG-IP DNS is not licensed. The design proposes proving Infoblox DTC first and buying F5 DNS only if DTC fails (§4.8) | DTC adds no new product and may already be licensed | The choice | After lab test L4 (§4.8) |
 | 4 | **A rebuild cycle for the regional BIG-IPs.** The design replaces instances from a new image about every six weeks instead of patching them in place (§4.6) | Instances stay identical and patched | The images and the schedule. This is new operating work for your team, and it is your call whether it is acceptable | Before the first BIG-IP is built (phase 0b) |
 | 5 | **AWS private connectivity.** A redundant pair of hosted Direct Connect connections over Equinix Fabric in two US metros (§6.4) | AWS is not reachable from the corporate network today | The circuits and the cloud router | Its own decision, with its own contract (design decision 4). Needed only if AWS is added |
 | 6 | **A firewall and a routing domain per company in each cloud region**, with a third segment for shared services (§25.4) | So that every path between the companies crosses two firewalls with separate rule bases, and one wrong rule is not enough to open a path | Every attachment and every rule base. Only your pipeline can attach a network | After lab test L3 (design decision 8) |
@@ -82,7 +82,7 @@ Five tests can change the foundations, so they run first (§17.2).
 
 Fourteen more follow. Each ends in a one-page record: what was set up, what was measured, and the change to the design.
 
-**What the lab phase would need from you:** a sandbox subscription and a sandbox AWS organisation; a lab BIG-IP and a lab Grid member; a pilot group, if identity agrees; and someone from each team to say when we have your systems wrong.
+**What the lab phase would need from you:** a sandbox subscription and a sandbox AWS organisation; a lab BIG-IP and a lab Grid member; test users in each child domain; a test zone at Cloudflare and three test repositories; a pilot group, if identity agrees; and someone from each team to say when we have your systems wrong.
 
 Unrun starter code for tests L1 to L5 exists and is offered to whoever would own each test.
 
@@ -96,7 +96,7 @@ Unrun starter code for tests L1 to L5 exists and is offered to whoever would own
 
 ## What is not known
 
-- **Nothing here is lab-tested.** §27 lists every design statement that is still untested.
+- **Nothing here is lab-tested.** §27 lists the untested statements the design depends on.
 - **How your systems work today**, beyond what application teams can see.
 - **Prices** for F5, Infoblox, Buoyant and Equinix.
 - **The size of the platform team** for two companies.
