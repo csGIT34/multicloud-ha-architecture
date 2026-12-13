@@ -1,0 +1,6 @@
+user_principal_name,expected
+test.user1@a.corp.example,a
+test.user2@a.corp.example,a
+test.user1@b.corp.example,b
+test.user2@b.corp.example,b
+adm.test1@a.corp.example,shared

@@ -1,0 +1,19 @@
+# This file is maintained automatically by "terraform init".
+# Manual edits may be lost in future updates.
+
+provider "registry.terraform.io/infobloxopen/infoblox" {
+  version     = "2.13.0"
+  constraints = ">= 2.9.0"
+  hashes = [
+    "h1:6bUlpE2Awgw2gZ08Bcvs1DAUG8gRNWnsDFsGLUx3rgk=",
+    "zh:1ae2798f3ae4fcbeb5711d6afcd92e57d5cf6400df87f6e92fe87d948276bab7",
+    "zh:408390f1918143417ed503d8591320e616b41ab3d4f32c03e3c134cb3ece721b",
+    "zh:43aec9a3c5ee5a4aa03deb46fdabd12830ff48ccc0afb81b85bba5898fc04200",
+    "zh:4a3c4f110f335edd6a0342c03189cc195625c76c7484abf1a800c92a55121314",
+    "zh:4b364c8cb0ae3ac49a30f0aca202d416e68b7499a201f0c737978f968ef2fa15",
+    "zh:771f773fb6cdd3eb8ce08d39c5c97a8cc1a3b08ae9b5d6173818fa93cad91d17",
+    "zh:9032d2f03349e9eddfd55d98644e1f2caba8e4bfa1c651ed342c665c9477f53f",
+    "zh:ad1eb40411aa661942e58afe06accbb3d279b9037ccc4f86930c73c07f5af41c",
+    "zh:e1ccad7806154922e43847beee4a96ae6feea7ab038b0094eb04b91a7ce14fe1",
+  ]
+}

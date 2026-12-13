@@ -1,0 +1,15 @@
+# Terraform: providers, state and local variable files. State and tfvars hold
+# identifiers of real tenants and accounts and must not be committed.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+
+# Lab inputs and filled-in records that name real users or accounts.
+lab/l1-company-value/expected.csv
+
+# Python
+__pycache__/
+*.pyc
