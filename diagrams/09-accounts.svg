@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1042" width="1480" height="1042" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="m0-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64748b"/></marker><marker id="m0-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#64748b"/></marker><marker id="m1-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#0f172a"/></marker><marker id="m1-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#0f172a"/></marker><marker id="m2-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#2563eb"/></marker><marker id="m2-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#2563eb"/></marker></defs>
+<rect width="1480" height="1042" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">Cloud services beyond Kubernetes: accounts, guardrails and a team's own pipeline</text>
+<text x="30" y="58" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Each team gets an account and a subscription per environment, under its own company's branch. The cloud enforces the boundary; the pipeline makes the safe path the easy one.</text>
+<text x="40" y="92" font-size="11" font-weight="700" fill="#475569" text-anchor="start">ONE STRUCTURE, MIRRORED IN BOTH CLOUDS · EVERY ACCOUNT AND SUBSCRIPTION IS CREATED FROM A PULL REQUEST</text>
+<rect x="40" y="104" width="1400" height="34" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="740.0" y="125.2" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">The root: one AWS organisation (organisational units) and one Azure tenant (management groups) · nothing of either company runs in the AWS management account</text>
+<polyline points="260,138 260,156" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="40" y="156" width="440" height="298" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8"/>
+<text x="54" y="178" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">Shared services</text>
+<text x="466" y="178" font-size="10.5" font-weight="400" fill="#475569" text-anchor="end">serves both companies, forwards nothing</text>
+<rect x="52" y="190" width="416" height="78" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="260.0" y="218.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Security</text>
+<text x="260.0" y="233.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">log archive · audit</text>
+<text x="260.0" y="248.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">the Wiz Outpost account and subscription</text>
+<rect x="52" y="277" width="416" height="78" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="260.0" y="305.15" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="middle">Infrastructure</text>
+<text x="260.0" y="320.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">transport · Transit Gateways · the Virtual WAN and its hubs</text>
+<text x="260.0" y="335.59999999999997" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">the shared-services segment: Infoblox, steering, jump hosts</text>
+<rect x="52" y="364" width="416" height="78" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="260.0" y="392.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Sandbox</text>
+<text x="260.0" y="407.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">throwaway accounts and the shared lab</text>
+<text x="260.0" y="422.59999999999997" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">no route to the corporate network · neither company's data</text>
+<polyline points="728,138 728,156" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="496" y="156" width="464" height="298" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<text x="510" y="178" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">Company A</text>
+<text x="946" y="178" font-size="10.5" font-weight="700" fill="#9f1239" text-anchor="end">guardrails on this branch: the wall</text>
+<rect x="508" y="190" width="440" height="58" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="728.0" y="208.875" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">Network</text>
+<text x="728.0" y="223.375" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">entry spoke: BIG-IP × 3, management cluster, resolver endpoints</text>
+<text x="728.0" y="237.875" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">on AWS also the inspection and egress VPC</text>
+<rect x="508" y="256" width="216" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="616.0" y="277.95" font-size="12" font-weight="600" fill="#1e3a8a" text-anchor="middle">Platform · internal</text>
+<text x="616.0" y="292.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">cells, data clusters, registries</text>
+<rect x="732" y="256" width="216" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="840.0" y="277.95" font-size="12" font-weight="600" fill="#1e3a8a" text-anchor="middle">Platform · online</text>
+<text x="840.0" y="292.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">online cells and data clusters</text>
+<rect x="508" y="314" width="216" height="50" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="616.0" y="335.95" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">Backup · internal</text>
+<text x="616.0" y="350.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">separate administrators and keys</text>
+<rect x="732" y="314" width="216" height="50" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="840.0" y="335.95" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">Backup · online</text>
+<text x="840.0" y="350.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">the same, kept apart</text>
+<rect x="508" y="392" width="216" height="50" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="616.0" y="413.95" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">Teams · internal</text>
+<text x="616.0" y="428.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">one per team and environment</text>
+<rect x="732" y="392" width="216" height="50" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="840.0" y="413.95" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">Teams · online</text>
+<text x="840.0" y="428.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">one per team and environment</text>
+<line x1="508" y1="378" x2="948" y2="378" stroke="#be123c" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="728" y="382" font-size="10" font-weight="700" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">guardrails above every team account and subscription</text>
+<polyline points="1208,138 1208,156" fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="976" y="156" width="464" height="298" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+<text x="990" y="178" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">Company B</text>
+<text x="1426" y="178" font-size="10.5" font-weight="700" fill="#9f1239" text-anchor="end">guardrails on this branch: the wall</text>
+<rect x="988" y="190" width="440" height="58" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="1208.0" y="208.875" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">Network</text>
+<text x="1208.0" y="223.375" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">entry spoke: BIG-IP × 3, management cluster, resolver endpoints</text>
+<text x="1208.0" y="237.875" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">on AWS also the inspection and egress VPC</text>
+<rect x="988" y="256" width="216" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1096.0" y="277.95" font-size="12" font-weight="600" fill="#1e3a8a" text-anchor="middle">Platform · internal</text>
+<text x="1096.0" y="292.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">cells, data clusters, registries</text>
+<rect x="1212" y="256" width="216" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1320.0" y="277.95" font-size="12" font-weight="600" fill="#1e3a8a" text-anchor="middle">Platform · online</text>
+<text x="1320.0" y="292.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">online cells and data clusters</text>
+<rect x="988" y="314" width="216" height="50" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1096.0" y="335.95" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">Backup · internal</text>
+<text x="1096.0" y="350.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">separate administrators and keys</text>
+<rect x="1212" y="314" width="216" height="50" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1320.0" y="335.95" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">Backup · online</text>
+<text x="1320.0" y="350.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">the same, kept apart</text>
+<rect x="988" y="392" width="216" height="50" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="1096.0" y="413.95" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">Teams · internal</text>
+<text x="1096.0" y="428.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">one per team and environment</text>
+<rect x="1212" y="392" width="216" height="50" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="1320.0" y="413.95" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">Teams · online</text>
+<text x="1320.0" y="428.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">one per team and environment</text>
+<line x1="988" y1="378" x2="1428" y2="378" stroke="#be123c" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1208" y="382" font-size="10" font-weight="700" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">guardrails above every team account and subscription</text>
+<rect x="40" y="472" width="690" height="248" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="56" y="494" font-size="12" font-weight="700" fill="#9a3412" text-anchor="start">AWS organisation</text>
+<rect x="54" y="506" width="662" height="62" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+<text x="385.0" y="526.15" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">The wall: on each company's branch</text>
+<text x="385.0" y="541.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">service control policy: a session whose company tag is neither this company's nor shared is refused</text>
+<text x="385.0" y="556.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">resource control policy: no access from outside the branch · no peering or resource shares across companies</text>
+<rect x="54" y="576" width="662" height="62" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+<text x="385.0" y="596.15" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">Guardrails above every team account</text>
+<text x="385.0" y="611.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">service control policies: the four regions, approved services, nothing public, no network building, no access keys</text>
+<text x="385.0" y="626.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a permissions boundary on every role a team creates</text>
+<rect x="54" y="646" width="662" height="62" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="385.0" y="666.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Access</text>
+<text x="385.0" y="681.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">team group → permission set: read and operate</text>
+<text x="385.0" y="696.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">write access by time-limited elevation, through that company's own groups</text>
+<rect x="750" y="472" width="690" height="248" rx="8" fill="#f0f9ff" stroke="#0078d4" stroke-width="1.5"/>
+<text x="1424" y="494" font-size="12" font-weight="700" fill="#075985" text-anchor="end">Azure management groups</text>
+<rect x="764" y="506" width="662" height="62" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+<text x="1095.0" y="526.15" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">The wall: on each company's branch</text>
+<text x="1095.0" y="541.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Azure Policy denies peering, private endpoints and hub connections that cross companies</text>
+<text x="1095.0" y="556.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">role assignments are written by pipelines only, each with a condition on roles and principals</text>
+<rect x="764" y="576" width="662" height="62" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.5"/>
+<text x="1095.0" y="596.15" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">Guardrails above every team subscription</text>
+<text x="1095.0" y="611.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Azure Policy deny: the four regions, approved resource types, nothing public, no network building, no client secrets</text>
+<text x="1095.0" y="626.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a team may assign only named roles, and only to its own identities</text>
+<rect x="764" y="646" width="662" height="62" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="1095.0" y="666.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Access</text>
+<text x="1095.0" y="681.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">team group → role at subscription scope: read and operate</text>
+<text x="1095.0" y="696.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">write access by time-limited elevation, through that company's own groups</text>
+<text x="40" y="764" font-size="11" font-weight="700" fill="#475569" text-anchor="start">A TEAM'S INFRASTRUCTURE PIPELINE — NO TICKET, NO STANDING WRITE ACCESS</text>
+<rect x="40" y="778" width="256" height="104" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+<text x="168.0" y="811.5375" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Pull request</text>
+<text x="168.0" y="826.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">to the team's own repository</text>
+<text x="168.0" y="841.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">platform modules · plan and</text>
+<text x="168.0" y="857.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">cost shown on the request</text>
+<polyline points="296,830 320.0,830.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1-e)"/>
+<rect x="326" y="778" width="256" height="104" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="454.0" y="811.5375" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Checks</text>
+<text x="454.0" y="826.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">policy as code repeats the</text>
+<text x="454.0" y="841.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">guardrails, so a refusal</text>
+<text x="454.0" y="857.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">comes with an explanation</text>
+<polyline points="582,830 606.0,830.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1-e)"/>
+<rect x="612" y="778" width="256" height="104" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="740.0" y="811.5375" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Apply</text>
+<text x="740.0" y="826.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">approval per environment</text>
+<text x="740.0" y="841.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">OIDC: a role for this team,</text>
+<text x="740.0" y="857.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">account and environment only</text>
+<polyline points="868,830 892.0,830.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1-e)"/>
+<rect x="898" y="778" width="256" height="104" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+<text x="1026.0" y="811.5375" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Team account or subscription</text>
+<text x="1026.0" y="826.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">queues, buckets, caches</text>
+<text x="1026.0" y="841.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">private endpoints only</text>
+<text x="1026.0" y="857.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">labelled for cost</text>
+<rect x="1184" y="778" width="256" height="104" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1312.0" y="811.5375" font-size="12.5" font-weight="600" fill="#1e3a8a" text-anchor="middle">Pods in the platform's clusters</text>
+<text x="1312.0" y="826.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">ServiceAccount → the team's role</text>
+<text x="1312.0" y="841.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">connected to every live cluster</text>
+<text x="1312.0" y="857.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">and to each new color</text>
+<polyline points="1160.0,830.0 1178.0,830.0" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" marker-end="url(#m2-e)" marker-start="url(#m2-s)"/>
+<text x="1169" y="902" font-size="10.5" font-weight="400" fill="#1e3a8a" text-anchor="middle">workload identity, no keys</text>
+<rect x="40" y="940" width="1400" height="78" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="740.0" y="968.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">The cloud is the boundary; the pipeline is a convenience</text>
+<text x="740.0" y="983.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">A team that bypassed its pipeline could still not leave its account, build a network, widen its own permissions or expose anything publicly.</text>
+<text x="740.0" y="998.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">On F5, and inside a Cloudflare account, it is the other way round: the product cannot enforce a team boundary, so the pipeline does.</text>
+</svg>

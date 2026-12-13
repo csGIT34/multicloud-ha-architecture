@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 800" width="1480" height="800" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="m0-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#0f172a"/></marker><marker id="m0-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#0f172a"/></marker></defs>
+<rect width="1480" height="800" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">Two companies in one estate: what each has of its own, and what is shared</text>
+<text x="30" y="58" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Each company gets its own instance of the platform. The tenants, the transport and a short list of services are shared.</text>
+<text x="40" y="92" font-size="11" font-weight="700" fill="#475569" text-anchor="start">SHARED TENANTS — THEY STAY SHARED · THE FEW ROLES THAT SPAN BOTH COMPANIES ARE HELD BY SHARED SERVICES, ELEVATED AND ALARMED</text>
+<rect x="40" y="104" width="220" height="84" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="150.0" y="142.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Active Directory forest</text>
+<text x="150.0" y="157.98749999999998" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a child domain per company</text>
+<rect x="276" y="104" width="220" height="84" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="386.0" y="135.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Entra tenant</text>
+<text x="386.0" y="150.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">one directory;</text>
+<text x="386.0" y="165.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">every member can list it</text>
+<rect x="512" y="104" width="220" height="84" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="622.0" y="142.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Okta tenant</text>
+<text x="622.0" y="157.98749999999998" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">in front of sign-in today</text>
+<rect x="748" y="104" width="220" height="84" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="858.0" y="142.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">AWS organisation</text>
+<text x="858.0" y="157.98749999999998" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">an OU branch per company</text>
+<rect x="984" y="104" width="220" height="84" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="1094.0" y="135.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Azure tenant</text>
+<text x="1094.0" y="150.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a management-group</text>
+<text x="1094.0" y="165.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">branch per company</text>
+<rect x="1220" y="104" width="220" height="84" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="1330.0" y="142.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">GitHub enterprise</text>
+<text x="1330.0" y="157.98749999999998" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">organisations per company</text>
+<rect x="40" y="216" width="650" height="396" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="56" y="240" font-size="14" font-weight="700" fill="#1e3a8a" text-anchor="start">Company A  ·  the protected side (§25.8)</text>
+<rect x="54" y="254" width="622" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="365.0" y="279.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Identity</text>
+<text x="365.0" y="294.9875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its child domain · team groups that can hold only its own people · its GitHub organisations · its approvers</text>
+<rect x="54" y="322" width="622" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="365.0" y="347.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Cloud structure</text>
+<text x="365.0" y="362.9875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its branch in each cloud · every account and subscription below it · guardrails attached to the branch</text>
+<rect x="54" y="390" width="622" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="365.0" y="415.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Network</text>
+<text x="365.0" y="430.9875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its address block · a routing domain and a firewall of its own in every region of each cloud · its own egress</text>
+<rect x="54" y="458" width="622" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="365.0" y="483.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Platform instance</text>
+<text x="365.0" y="498.9875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">regional BIG-IPs · app cells · data clusters · management clusters · registries · issuing CAs · keys and backups</text>
+<rect x="54" y="526" width="304" height="70" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="206.0" y="550.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Internal zone</text>
+<text x="206.0" y="565.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">private: corporate network only</text>
+<text x="206.0" y="580.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">sections 3 to 24, per company</text>
+<rect x="372" y="526" width="304" height="70" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="524.0" y="550.15" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">Online zone</text>
+<text x="524.0" y="565.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">customer applications</text>
+<text x="524.0" y="580.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">one way in from the internet (§26)</text>
+<rect x="790" y="216" width="650" height="396" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="806" y="240" font-size="14" font-weight="700" fill="#14532d" text-anchor="start">Company B</text>
+<rect x="804" y="254" width="622" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="1115.0" y="279.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Identity</text>
+<text x="1115.0" y="294.9875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its child domain · team groups that can hold only its own people · its GitHub organisations · its approvers</text>
+<rect x="804" y="322" width="622" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="1115.0" y="347.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Cloud structure</text>
+<text x="1115.0" y="362.9875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its branch in each cloud · every account and subscription below it · guardrails attached to the branch</text>
+<rect x="804" y="390" width="622" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="1115.0" y="415.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Network</text>
+<text x="1115.0" y="430.9875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its address block · a routing domain and a firewall of its own in every region of each cloud · its own egress</text>
+<rect x="804" y="458" width="622" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="1115.0" y="483.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Platform instance</text>
+<text x="1115.0" y="498.9875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">regional BIG-IPs · app cells · data clusters · management clusters · registries · issuing CAs · keys and backups</text>
+<rect x="804" y="526" width="304" height="70" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="956.0" y="550.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Internal zone</text>
+<text x="956.0" y="565.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">private: corporate network only</text>
+<text x="956.0" y="580.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">sections 3 to 24, per company</text>
+<rect x="1122" y="526" width="304" height="70" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="1274.0" y="550.15" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">Online zone</text>
+<text x="1274.0" y="565.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">customer applications</text>
+<text x="1274.0" y="580.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">one way in from the internet (§26)</text>
+<line x1="740" y1="210" x2="740" y2="618" stroke="#be123c" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="740" y="290.0" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">no route</text>
+<text x="740" y="305.75" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">no shared</text>
+<text x="740" y="321.5" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">cluster,</text>
+<text x="740" y="337.25" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">database,</text>
+<text x="740" y="353.0" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">bucket</text>
+<text x="740" y="368.75" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">or key</text>
+<polyline points="696.0,487.0 784.0,487.0" fill="none" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<text x="740" y="508.0" font-size="10.5" font-weight="600" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">named flows</text>
+<text x="740" y="523.75" font-size="10.5" font-weight="600" fill="#0f172a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">only (§25.5)</text>
+<text x="40" y="642" font-size="11" font-weight="700" fill="#475569" text-anchor="start">SHARED SERVICES — A THIRD SEGMENT THAT REACHES BOTH COMPANIES AND FORWARDS NOTHING BETWEEN THEM</text>
+<rect x="40" y="654" width="220" height="70" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="150.0" y="678.15" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="middle">DNS and region steering</text>
+<text x="150.0" y="693.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Infoblox Grid, steering engine</text>
+<text x="150.0" y="708.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">zones and permissions per company</text>
+<rect x="276" y="654" width="220" height="70" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="386.0" y="678.15" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="middle">Transport</text>
+<text x="386.0" y="693.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">circuits, Equinix Fabric Cloud Router</text>
+<text x="386.0" y="708.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">each company filters what arrives</text>
+<rect x="512" y="654" width="220" height="70" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="622.0" y="678.15" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="middle">Observability and SIEM</text>
+<text x="622.0" y="693.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">one backend, every signal labelled</text>
+<text x="622.0" y="708.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">each company sees its own</text>
+<rect x="748" y="654" width="220" height="70" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="858.0" y="678.15" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="middle">Wiz</text>
+<text x="858.0" y="693.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">one list of findings for both</text>
+<text x="858.0" y="708.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">scanning runs in its Outpost</text>
+<rect x="984" y="654" width="220" height="70" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="1094.0" y="678.15" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="middle">Platform PKI</text>
+<text x="1094.0" y="693.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">the offline root is shared</text>
+<text x="1094.0" y="708.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">issuing CAs are per company</text>
+<rect x="1220" y="654" width="220" height="70" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="1330.0" y="670.5375" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="middle">People</text>
+<text x="1330.0" y="685.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">central IT, platform team, security</text>
+<text x="1330.0" y="700.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">no standing access</text>
+<text x="1330.0" y="716.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">elevation per company</text>
+<rect x="40" y="738" width="1400" height="46" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="740.0" y="757.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">What shared tenants cannot separate</text>
+<text x="740.0" y="772.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">A directory everyone can read, one forest, a few roles that span both, one relationship with each provider, one transport. Accepted, and limited as section 25.1 says.</text>
+</svg>

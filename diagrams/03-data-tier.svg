@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 886" width="1480" height="886" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="m0-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#7c3aed"/></marker><marker id="m0-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#7c3aed"/></marker><marker id="m1-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#ea580c"/></marker><marker id="m1-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#ea580c"/></marker></defs>
+<rect width="1480" height="886" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">Data tier: one database group has one Postgres write primary and a promotable replica cluster per region</text>
+<text x="30" y="58" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Physical streaming replication between identical CloudNativePG clusters; every cluster also archives WAL to object storage in its own cloud</text>
+<rect x="40" y="150" width="310" height="290" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="54" y="176" font-size="13.5" font-weight="700" fill="#9a3412" text-anchor="start">AWS us-west-2</text>
+<text x="336" y="176" font-size="12" font-weight="700" fill="#5b21b6" text-anchor="end">READ + DR</text>
+<rect x="52" y="190" width="286" height="38" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="195.0" y="212.85" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PgBouncer · pg-rw → primary · pg-ro → local</text>
+<rect x="52" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="95.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">leader</text>
+<text x="95.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 1</text>
+<text x="95.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">receives WAL</text>
+<rect x="152" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="195.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">replica</text>
+<text x="195.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 2</text>
+<text x="195.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">local stream</text>
+<rect x="252" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="295.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">replica</text>
+<text x="295.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 3</text>
+<text x="295.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">local stream</text>
+<text x="195.0" y="354" font-size="11" font-weight="400" fill="#0f172a" text-anchor="middle">read-only · serves pg-ro to local cells</text>
+<text x="195.0" y="372" font-size="11" font-weight="400" fill="#0f172a" text-anchor="middle">same size as primary · promotable</text>
+<text x="195.0" y="398" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pg-a-aws-usw2 · EBS io2 / gp3 · dedicated nodes</text>
+<text x="195.0" y="415" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">CloudNativePG on long-lived EKS data cluster</text>
+<polyline points="195,440 195.0,494.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<text x="185" y="474" font-size="10" font-weight="400" fill="#5b21b6" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">continuous archive</text>
+<rect x="40" y="500" width="310" height="62" rx="8" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
+<text x="195.0" y="527.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">S3 · us-west-2</text>
+<text x="195.0" y="542.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">WAL archive + base backups · point-in-time recovery</text>
+<rect x="403" y="150" width="310" height="290" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="417" y="176" font-size="13.5" font-weight="700" fill="#9a3412" text-anchor="start">AWS us-east-1</text>
+<text x="699" y="176" font-size="12" font-weight="700" fill="#5b21b6" text-anchor="end">PRIMARY</text>
+<rect x="415" y="190" width="286" height="38" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="558.0" y="212.85" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PgBouncer · pg-rw → primary · pg-ro → local</text>
+<rect x="415" y="246" width="86" height="82" rx="8" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="458.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">primary</text>
+<text x="458.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 1</text>
+<text x="458.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">read-write</text>
+<rect x="515" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="558.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">standby</text>
+<text x="558.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 2</text>
+<text x="558.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">quorum sync</text>
+<rect x="615" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="658.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">standby</text>
+<text x="658.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 3</text>
+<text x="658.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">quorum sync</text>
+<text x="558.0" y="354" font-size="11" font-weight="400" fill="#0f172a" text-anchor="middle">synchronous quorum (ANY 1) → RPO 0 in region</text>
+<text x="558.0" y="372" font-size="11" font-weight="400" fill="#0f172a" text-anchor="middle">automatic failover, typically under a minute</text>
+<text x="558.0" y="398" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pg-a-aws-use1 · EBS io2 / gp3 · dedicated nodes</text>
+<text x="558.0" y="415" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">CloudNativePG on long-lived EKS data cluster</text>
+<polyline points="558,440 558.0,494.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<text x="548" y="474" font-size="10" font-weight="400" fill="#5b21b6" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">continuous archive</text>
+<rect x="403" y="500" width="310" height="62" rx="8" fill="#ffffff" stroke="#f59e0b" stroke-width="2"/>
+<text x="558.0" y="527.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">S3 · us-east-1</text>
+<text x="558.0" y="542.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">WAL archive + base backups · point-in-time recovery</text>
+<rect x="767" y="150" width="310" height="290" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="781" y="176" font-size="13.5" font-weight="700" fill="#075985" text-anchor="start">Azure East US 2</text>
+<text x="1063" y="176" font-size="12" font-weight="700" fill="#5b21b6" text-anchor="end">HOT STANDBY</text>
+<rect x="779" y="190" width="286" height="38" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="922.0" y="212.85" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PgBouncer · pg-rw → primary · pg-ro → local</text>
+<rect x="779" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="822.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">leader</text>
+<text x="822.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 1</text>
+<text x="822.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">receives WAL</text>
+<rect x="879" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="922.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">replica</text>
+<text x="922.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 2</text>
+<text x="922.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">local stream</text>
+<rect x="979" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1022.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">replica</text>
+<text x="1022.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 3</text>
+<text x="1022.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">local stream</text>
+<text x="922.0" y="354" font-size="11" font-weight="400" fill="#0f172a" text-anchor="middle">read-only · serves pg-ro to local cells</text>
+<text x="922.0" y="372" font-size="11" font-weight="400" fill="#0f172a" text-anchor="middle">same size as primary · promotable</text>
+<text x="922.0" y="398" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pg-a-az-eus2 · Premium SSD v2 · dedicated nodes</text>
+<text x="922.0" y="415" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">CloudNativePG on long-lived AKS data cluster</text>
+<polyline points="922,440 922.0,494.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<text x="912" y="474" font-size="10" font-weight="400" fill="#5b21b6" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">continuous archive</text>
+<rect x="767" y="500" width="310" height="62" rx="8" fill="#ffffff" stroke="#0078d4" stroke-width="2"/>
+<text x="922.0" y="527.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Blob · East US 2</text>
+<text x="922.0" y="542.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">WAL archive + base backups · point-in-time recovery</text>
+<rect x="1130" y="150" width="310" height="290" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1144" y="176" font-size="13.5" font-weight="700" fill="#075985" text-anchor="start">Azure West US 2</text>
+<text x="1426" y="176" font-size="12" font-weight="700" fill="#5b21b6" text-anchor="end">READ + DR</text>
+<rect x="1142" y="190" width="286" height="38" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1285.0" y="212.85" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PgBouncer · pg-rw → primary · pg-ro → local</text>
+<rect x="1142" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1185.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">leader</text>
+<text x="1185.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 1</text>
+<text x="1185.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">receives WAL</text>
+<rect x="1242" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1285.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">replica</text>
+<text x="1285.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 2</text>
+<text x="1285.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">local stream</text>
+<rect x="1342" y="246" width="86" height="82" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1385.0" y="276.7" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">replica</text>
+<text x="1385.0" y="291.2" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 3</text>
+<text x="1385.0" y="305.7" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">local stream</text>
+<text x="1285.0" y="354" font-size="11" font-weight="400" fill="#0f172a" text-anchor="middle">read-only · serves pg-ro to local cells</text>
+<text x="1285.0" y="372" font-size="11" font-weight="400" fill="#0f172a" text-anchor="middle">same size as primary · promotable</text>
+<text x="1285.0" y="398" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pg-a-az-wus2 · Premium SSD v2 · dedicated nodes</text>
+<text x="1285.0" y="415" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">CloudNativePG on long-lived AKS data cluster</text>
+<polyline points="1285,440 1285.0,494.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<text x="1275" y="474" font-size="10" font-weight="400" fill="#5b21b6" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">continuous archive</text>
+<rect x="1130" y="500" width="310" height="62" rx="8" fill="#ffffff" stroke="#0078d4" stroke-width="2"/>
+<text x="1285.0" y="527.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Blob · West US 2</text>
+<text x="1285.0" y="542.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">WAL archive + base backups · point-in-time recovery</text>
+<text x="740" y="94" font-size="12" font-weight="600" fill="#ea580c" text-anchor="middle">pg-rw — every app cell of the company writes to the group's one current primary; other regions reach it over the private transport</text>
+<polyline points="195,116 1285,116" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="195,150 195,116" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="195" cy="150" r="4" fill="#ea580c"/>
+<polyline points="922,150 922,116" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="922" cy="150" r="4" fill="#ea580c"/>
+<polyline points="1285,150 1285,116" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="1285" cy="150" r="4" fill="#ea580c"/>
+<polyline points="558,116 558.0,144.0" fill="none" stroke="#ea580c" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m1-e)"/>
+<polyline points="403,287 356.0,287.0" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<text x="376.5" y="278" font-size="10.5" font-weight="600" fill="#5b21b6" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">async</text>
+<polyline points="713,287 761.0,287.0" fill="none" stroke="#7c3aed" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<text x="740.0" y="278" font-size="10.5" font-weight="600" fill="#5b21b6" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">async</text>
+<polyline points="1077,287 1124.0,287.0" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<text x="1103.5" y="278" font-size="10.5" font-weight="600" fill="#5b21b6" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">async</text>
+<text x="1103.5" y="305" font-size="10" font-weight="400" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">cascade</text>
+<polyline points="693,500 791.8,443.0" fill="none" stroke="#7c3aed" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#m0-e)" stroke-dasharray="5 4"/>
+<text x="742.0" y="462" font-size="10" font-weight="400" fill="#5b21b6" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">archive fallback</text>
+<rect x="40" y="600" width="453" height="118" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="56" y="626" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Instance or AZ loss — automatic</text>
+<text x="56" y="650" font-size="11" font-weight="400" fill="#475569" text-anchor="start">CloudNativePG promotes a synchronous standby.</text>
+<text x="56" y="669" font-size="11" font-weight="400" fill="#475569" text-anchor="start">RPO 0 · writes resume in under a minute · pg-rw follows.</text>
+<text x="56" y="688" font-size="11" font-weight="400" fill="#475569" text-anchor="start">No human, no cross-region change.</text>
+<rect x="513" y="600" width="453" height="118" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="529" y="626" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Region or cloud loss — human decision, automated run</text>
+<text x="529" y="650" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Fence old primary → promote East US 2 → repoint pg-rw.</text>
+<text x="529" y="669" font-size="11" font-weight="400" fill="#475569" text-anchor="start">RPO = replication lag (seconds) · RTO ≤ 15 min.</text>
+<text x="529" y="688" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Never automatic: two sites cannot tell failure from partition.</text>
+<rect x="986" y="600" width="453" height="118" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="1002" y="626" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Planned switchover — zero data loss</text>
+<text x="1002" y="650" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Demote the primary cluster, promote the target with the</text>
+<text x="1002" y="669" font-size="11" font-weight="400" fill="#475569" text-anchor="start">demotion token; the old primary follows as a replica.</text>
+<text x="1002" y="688" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Rehearsed quarterly: the primary alternates clouds.</text>
+<rect x="40" y="740" width="1400" height="64" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="56" y="765" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Stream first, archive second: a replica cluster follows its source over streaming replication and falls back to replaying WAL from the source's object store when the stream is unavailable,</text>
+<text x="56" y="785" font-size="11" font-weight="400" fill="#475569" text-anchor="start">so an interconnect outage raises lag instead of breaking the replica. Each cluster also keeps its own full backup set in its own cloud, so either cloud can be promoted or rebuilt with nothing reachable in the other.</text>
+<rect x="40" y="816" width="1400" height="50" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="740.0" y="837.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">One database group is drawn: company A's, in its internal zone</text>
+<text x="740.0" y="852.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Each company has at least one group, and one more if it has customer applications, in its online zone (diagram 12). No cluster, object store, backup or key is shared between companies or between zones.</text>
+</svg>

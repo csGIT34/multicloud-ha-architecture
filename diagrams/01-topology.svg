@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1090" width="1480" height="1090" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="m0-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#0d9488"/></marker><marker id="m0-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#0d9488"/></marker><marker id="m1-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#2563eb"/></marker><marker id="m1-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#2563eb"/></marker><marker id="m2-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#16a34a"/></marker><marker id="m2-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#16a34a"/></marker><marker id="m3-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#7c3aed"/></marker><marker id="m3-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#7c3aed"/></marker></defs>
+<rect width="1480" height="1090" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">One company's internal zone: private only, two clouds, four regions</text>
+<text x="30" y="58" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Company A is drawn; company B has the same, built from the same code. Eight app cells (2 clouds × 2 regions × blue/green) in front of one Postgres write primary. The online zone is in diagram 12.</text>
+<rect x="240" y="76" width="1000" height="150" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="256" y="98" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Corporate network (on-premises) and what both companies share</text>
+<rect x="256" y="108" width="228" height="62" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="370.0" y="128.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Company A's clients</text>
+<text x="370.0" y="143.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its own corporate segments</text>
+<text x="370.0" y="158.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">sites · VPN / ZTNA users</text>
+<rect x="500" y="108" width="228" height="62" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="614.0" y="128.15" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">Infoblox Grid · shared</text>
+<text x="614.0" y="143.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Grid Master + members</text>
+<text x="614.0" y="158.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">DNS · IPAM · zones per company</text>
+<rect x="744" y="108" width="228" height="62" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="858.0" y="128.15" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">Steering engine · shared</text>
+<text x="858.0" y="143.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">GSLB listeners on-premises</text>
+<text x="858.0" y="158.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">two sync groups</text>
+<rect x="988" y="108" width="228" height="62" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="1102.0" y="128.15" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="middle">Transport · shared</text>
+<text x="1102.0" y="143.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">ExpressRoute + Direct Connect</text>
+<text x="1102.0" y="158.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">on Equinix Fabric Cloud Router</text>
+<text x="740" y="206" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">① client asks Infoblox   →   ② gslb zone is delegated to any steering listener   →   ③ answer: company A's regional BIG-IP address   →   ④ client connects over the private transport</text>
+<rect x="30" y="300" width="670" height="570" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+<text x="48" y="325" font-size="16" font-weight="700" fill="#9a3412" text-anchor="start">AWS</text>
+<polyline points="440,226 205.4,335.5" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="45" y="338" width="310" height="456" rx="8" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="59" y="360" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">us-west-2 · Oregon</text>
+<rect x="59" y="372" width="282" height="46" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="200.0" y="391.775" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="middle">Shared-services segment · both companies</text>
+<text x="200.0" y="406.275" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Infoblox members × 2 · steering listener · jump hosts</text>
+<rect x="59" y="426" width="282" height="62" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="200.0" y="446.525" font-size="11.5" font-weight="600" fill="#9f1239" text-anchor="middle">Company A's entry spoke (long-lived VMs)</text>
+<text x="200.0" y="461.025" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">BIG-IP × 3 behind internal LB — ratio blue / green</text>
+<text x="200.0" y="475.525" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">management cluster · DNS resolver endpoints</text>
+<polyline points="126,488 126.0,502.0" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m1-e)"/>
+<polyline points="274,488 274.0,502.0" fill="none" stroke="#16a34a" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m2-e)" stroke-dasharray="4 3"/>
+<rect x="59" y="508" width="134" height="112" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="126.0" y="538.0999999999999" font-size="13" font-weight="600" fill="#1e3a8a" text-anchor="middle">EKS blue</text>
+<text x="126.0" y="553.3249999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a-aws-usw2-blue</text>
+<text x="126.0" y="568.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">LIVE · ratio 100</text>
+<text x="126.0" y="583.7749999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">full app stack</text>
+<text x="126.0" y="598.9999999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">3 AZ · autoscaled</text>
+<rect x="207" y="508" width="134" height="112" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="274.0" y="538.0999999999999" font-size="13" font-weight="600" fill="#14532d" text-anchor="middle">EKS green</text>
+<text x="274.0" y="553.3249999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a-aws-usw2-green</text>
+<text x="274.0" y="568.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">NEXT · ratio 0</text>
+<text x="274.0" y="583.7749999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">built per rollout</text>
+<text x="274.0" y="598.9999999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">then roles swap</text>
+<polyline points="126,620 126.0,638.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m3-e)"/>
+<polyline points="274,620 274.0,638.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m3-e)" stroke-dasharray="4 3"/>
+<rect x="59" y="644" width="282" height="136" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="200" y="664" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">EKS data cluster (long-lived)</text>
+<rect x="69" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="110.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG replica</text>
+<text x="110.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 1</text>
+<rect x="159" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="200.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG replica</text>
+<text x="200.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 2</text>
+<rect x="249" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="290.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG replica</text>
+<text x="290.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 3</text>
+<text x="200" y="740" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pg-a-aws-usw2 · CloudNativePG ×3 + PgBouncer</text>
+<text x="200" y="762" font-size="12" font-weight="700" fill="#5b21b6" text-anchor="middle">READ + DR</text>
+<polyline points="640,226 534.2,333.7" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="375" y="338" width="310" height="456" rx="8" fill="#ffffff" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="389" y="360" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">us-east-1 · N. Virginia</text>
+<rect x="389" y="372" width="282" height="46" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="530.0" y="391.775" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="middle">Shared-services segment · both companies</text>
+<text x="530.0" y="406.275" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Infoblox members × 2 · steering listener · jump hosts</text>
+<rect x="389" y="426" width="282" height="62" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="530.0" y="446.525" font-size="11.5" font-weight="600" fill="#9f1239" text-anchor="middle">Company A's entry spoke (long-lived VMs)</text>
+<text x="530.0" y="461.025" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">BIG-IP × 3 behind internal LB — ratio blue / green</text>
+<text x="530.0" y="475.525" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">management cluster · DNS resolver endpoints</text>
+<polyline points="456,488 456.0,502.0" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m1-e)"/>
+<polyline points="604,488 604.0,502.0" fill="none" stroke="#16a34a" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m2-e)" stroke-dasharray="4 3"/>
+<rect x="389" y="508" width="134" height="112" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="456.0" y="538.0999999999999" font-size="13" font-weight="600" fill="#1e3a8a" text-anchor="middle">EKS blue</text>
+<text x="456.0" y="553.3249999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a-aws-use1-blue</text>
+<text x="456.0" y="568.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">LIVE · ratio 100</text>
+<text x="456.0" y="583.7749999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">full app stack</text>
+<text x="456.0" y="598.9999999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">3 AZ · autoscaled</text>
+<rect x="537" y="508" width="134" height="112" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="604.0" y="538.0999999999999" font-size="13" font-weight="600" fill="#14532d" text-anchor="middle">EKS green</text>
+<text x="604.0" y="553.3249999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a-aws-use1-green</text>
+<text x="604.0" y="568.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">NEXT · ratio 0</text>
+<text x="604.0" y="583.7749999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">built per rollout</text>
+<text x="604.0" y="598.9999999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">then roles swap</text>
+<polyline points="456,620 456.0,638.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m3-e)"/>
+<polyline points="604,620 604.0,638.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m3-e)" stroke-dasharray="4 3"/>
+<rect x="389" y="644" width="282" height="136" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="530" y="664" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">EKS data cluster (long-lived)</text>
+<rect x="399" y="674" width="82" height="44" rx="8" fill="#ddd6fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="440.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG primary</text>
+<text x="440.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 1</text>
+<rect x="489" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="530.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG sync</text>
+<text x="530.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 2</text>
+<rect x="579" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="620.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG sync</text>
+<text x="620.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 3</text>
+<text x="530" y="740" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pg-a-aws-use1 · CloudNativePG ×3 + PgBouncer</text>
+<text x="530" y="762" font-size="12" font-weight="700" fill="#5b21b6" text-anchor="middle">WRITE PRIMARY</text>
+<rect x="45" y="806" width="640" height="50" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="365.0" y="827.775" font-size="11.5" font-weight="600" fill="#115e59" text-anchor="middle">Transit Gateway: company A's route table · company A's inspection and egress VPC</text>
+<text x="365.0" y="842.275" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">shared: the Transit Gateway itself and the one Direct Connect gateway</text>
+<rect x="780" y="300" width="670" height="570" rx="12" fill="#f0f9ff" stroke="#0078d4" stroke-width="2"/>
+<text x="798" y="325" font-size="16" font-weight="700" fill="#075985" text-anchor="start">Azure</text>
+<polyline points="840,226 945.8,333.7" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="795" y="338" width="310" height="456" rx="8" fill="#ffffff" stroke="#0078d4" stroke-width="1.5"/>
+<text x="809" y="360" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">East US 2 · Virginia</text>
+<rect x="809" y="372" width="282" height="46" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="950.0" y="391.775" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="middle">Shared-services segment · both companies</text>
+<text x="950.0" y="406.275" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Infoblox members × 2 · steering listener · jump hosts</text>
+<rect x="809" y="426" width="282" height="62" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="950.0" y="446.525" font-size="11.5" font-weight="600" fill="#9f1239" text-anchor="middle">Company A's entry spoke (long-lived VMs)</text>
+<text x="950.0" y="461.025" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">BIG-IP × 3 behind internal LB — ratio blue / green</text>
+<text x="950.0" y="475.525" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">management cluster · DNS resolver endpoints</text>
+<polyline points="876,488 876.0,502.0" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m1-e)"/>
+<polyline points="1024,488 1024.0,502.0" fill="none" stroke="#16a34a" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m2-e)" stroke-dasharray="4 3"/>
+<rect x="809" y="508" width="134" height="112" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="876.0" y="538.0999999999999" font-size="13" font-weight="600" fill="#1e3a8a" text-anchor="middle">AKS blue</text>
+<text x="876.0" y="553.3249999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a-az-eus2-blue</text>
+<text x="876.0" y="568.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">LIVE · ratio 100</text>
+<text x="876.0" y="583.7749999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">full app stack</text>
+<text x="876.0" y="598.9999999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">3 AZ · autoscaled</text>
+<rect x="957" y="508" width="134" height="112" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1024.0" y="538.0999999999999" font-size="13" font-weight="600" fill="#14532d" text-anchor="middle">AKS green</text>
+<text x="1024.0" y="553.3249999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a-az-eus2-green</text>
+<text x="1024.0" y="568.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">NEXT · ratio 0</text>
+<text x="1024.0" y="583.7749999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">built per rollout</text>
+<text x="1024.0" y="598.9999999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">then roles swap</text>
+<polyline points="876,620 876.0,638.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m3-e)"/>
+<polyline points="1024,620 1024.0,638.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m3-e)" stroke-dasharray="4 3"/>
+<rect x="809" y="644" width="282" height="136" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="950" y="664" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">AKS data cluster (long-lived)</text>
+<rect x="819" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="860.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG replica</text>
+<text x="860.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 1</text>
+<rect x="909" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="950.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG replica</text>
+<text x="950.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 2</text>
+<rect x="999" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1040.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG replica</text>
+<text x="1040.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 3</text>
+<text x="950" y="740" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pg-a-az-eus2 · CloudNativePG ×3 + PgBouncer</text>
+<text x="950" y="762" font-size="12" font-weight="700" fill="#5b21b6" text-anchor="middle">HOT STANDBY</text>
+<polyline points="1040,226 1274.6,335.5" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="1125" y="338" width="310" height="456" rx="8" fill="#ffffff" stroke="#0078d4" stroke-width="1.5"/>
+<text x="1139" y="360" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">West US 2 · Washington</text>
+<rect x="1139" y="372" width="282" height="46" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="1280.0" y="391.775" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="middle">Shared-services segment · both companies</text>
+<text x="1280.0" y="406.275" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Infoblox members × 2 · steering listener · jump hosts</text>
+<rect x="1139" y="426" width="282" height="62" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="1280.0" y="446.525" font-size="11.5" font-weight="600" fill="#9f1239" text-anchor="middle">Company A's entry spoke (long-lived VMs)</text>
+<text x="1280.0" y="461.025" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">BIG-IP × 3 behind internal LB — ratio blue / green</text>
+<text x="1280.0" y="475.525" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">management cluster · DNS resolver endpoints</text>
+<polyline points="1206,488 1206.0,502.0" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m1-e)"/>
+<polyline points="1354,488 1354.0,502.0" fill="none" stroke="#16a34a" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m2-e)" stroke-dasharray="4 3"/>
+<rect x="1139" y="508" width="134" height="112" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1206.0" y="538.0999999999999" font-size="13" font-weight="600" fill="#1e3a8a" text-anchor="middle">AKS blue</text>
+<text x="1206.0" y="553.3249999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a-az-wus2-blue</text>
+<text x="1206.0" y="568.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">LIVE · ratio 100</text>
+<text x="1206.0" y="583.7749999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">full app stack</text>
+<text x="1206.0" y="598.9999999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">3 AZ · autoscaled</text>
+<rect x="1287" y="508" width="134" height="112" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1354.0" y="538.0999999999999" font-size="13" font-weight="600" fill="#14532d" text-anchor="middle">AKS green</text>
+<text x="1354.0" y="553.3249999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a-az-wus2-green</text>
+<text x="1354.0" y="568.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">NEXT · ratio 0</text>
+<text x="1354.0" y="583.7749999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">built per rollout</text>
+<text x="1354.0" y="598.9999999999999" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">then roles swap</text>
+<polyline points="1206,620 1206.0,638.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m3-e)"/>
+<polyline points="1354,620 1354.0,638.0" fill="none" stroke="#7c3aed" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m3-e)" stroke-dasharray="4 3"/>
+<rect x="1139" y="644" width="282" height="136" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1280" y="664" font-size="12" font-weight="600" fill="#5b21b6" text-anchor="middle">AKS data cluster (long-lived)</text>
+<rect x="1149" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1190.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG replica</text>
+<text x="1190.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 1</text>
+<rect x="1239" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1280.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG replica</text>
+<text x="1280.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 2</text>
+<rect x="1329" y="674" width="82" height="44" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1370.0" y="692.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">PG replica</text>
+<text x="1370.0" y="707.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">AZ 3</text>
+<text x="1280" y="740" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pg-a-az-wus2 · CloudNativePG ×3 + PgBouncer</text>
+<text x="1280" y="762" font-size="12" font-weight="700" fill="#5b21b6" text-anchor="middle">READ + DR</text>
+<rect x="795" y="806" width="640" height="50" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="1115.0" y="827.775" font-size="11.5" font-weight="600" fill="#115e59" text-anchor="middle">Virtual WAN: company A's hub · Azure Firewall + routing intent · ExpressRoute gateway</text>
+<text x="1115.0" y="842.275" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">shared: the Virtual WAN itself; company B and shared services have hubs of their own</text>
+<text x="740" y="268" font-size="10.5" font-weight="600" fill="#115e59" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Direct Connect / ExpressRoute only</text>
+<polyline points="389,696 347.0,696.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" marker-end="url(#m3-e)"/>
+<text x="365" y="688" font-size="10" font-weight="400" fill="#5b21b6" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">async</text>
+<polyline points="671,696 803.0,696.0" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linejoin="round" marker-end="url(#m3-e)"/>
+<text x="740" y="674" font-size="10.5" font-weight="600" fill="#5b21b6" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">async</text>
+<text x="740" y="687" font-size="10" font-weight="400" fill="#5b21b6" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">mTLS stream</text>
+<polyline points="1091,696 1133.0,696.0" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round" marker-end="url(#m3-e)"/>
+<text x="1115" y="688" font-size="10" font-weight="400" fill="#5b21b6" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">async</text>
+<polyline points="691.0,831.0 789.0,831.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<polyline points="740,835 740,892" fill="none" stroke="#0d9488" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="2 3"/>
+<text x="740" y="906" font-size="11.5" font-weight="600" fill="#115e59" text-anchor="middle">Cloud to cloud: Direct Connect ⇄ ExpressRoute joined on Equinix Fabric Cloud Router in two metros (shared transport) · IPsec VPN as backup path (BGP)</text>
+<rect x="30" y="924" width="1420" height="122" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="46" y="946" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Platform services — one code base builds both companies' instances · each cloud keeps running and stays operable if the other is down</text>
+<rect x="44" y="958" width="222" height="76" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="155.0" y="985.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Build</text>
+<text x="155.0" y="1000.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">one image, signed (cosign)</text>
+<text x="155.0" y="1015.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">company A's registries: ECR and ACR</text>
+<rect x="280" y="958" width="222" height="76" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="391.0" y="977.5375" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Deploy</text>
+<text x="391.0" y="992.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Argo CD in every cluster (pull)</text>
+<text x="391.0" y="1007.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">company A's GitHub organisations</text>
+<text x="391.0" y="1023.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">and the platform's</text>
+<rect x="516" y="958" width="222" height="76" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="627.0" y="977.5375" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Infrastructure</text>
+<text x="627.0" y="992.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">OpenTofu cell factory</text>
+<text x="627.0" y="1007.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">same module contract per cloud</text>
+<text x="627.0" y="1023.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">the company is a parameter</text>
+<rect x="752" y="958" width="222" height="76" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="863.0" y="977.5375" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Identity</text>
+<text x="863.0" y="992.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Okta today, Entra ID the target</text>
+<text x="863.0" y="1007.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a company value on every user</text>
+<text x="863.0" y="1023.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">workload OIDC federation</text>
+<rect x="988" y="958" width="222" height="76" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="1099.0" y="977.5375" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Secrets + PKI</text>
+<text x="1099.0" y="992.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">Secrets Manager + Key Vault</text>
+<text x="1099.0" y="1007.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">External Secrets · cert-manager</text>
+<text x="1099.0" y="1023.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">issuing CA per company and cloud</text>
+<rect x="1224" y="958" width="222" height="76" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="1335.0" y="977.5375" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Observability</text>
+<text x="1335.0" y="992.7625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">OpenTelemetry → shared backend</text>
+<text x="1335.0" y="1007.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">every signal carries the company</text>
+<text x="1335.0" y="1023.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">synthetic probes per front end</text>
+<rect x="30" y="1059" width="18" height="14" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="56" y="1070" font-size="11" font-weight="400" fill="#475569" text-anchor="start">live color (takes traffic)</text>
+<rect x="251.20000000000002" y="1059" width="18" height="14" rx="3" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="277.20000000000005" y="1070" font-size="11" font-weight="400" fill="#475569" text-anchor="start">next color (ratio 0 until rollout)</text>
+<rect x="522.0" y="1059" width="18" height="14" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="548.0" y="1070" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Postgres data tier + replication</text>
+<rect x="780.4" y="1059" width="18" height="14" rx="3" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="806.4" y="1070" font-size="11" font-weight="400" fill="#475569" text-anchor="start">entry tier: F5 + Infoblox</text>
+<rect x="995.4" y="1059" width="18" height="14" rx="3" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="1021.4" y="1070" font-size="11" font-weight="400" fill="#475569" text-anchor="start">private network</text>
+<rect x="1148.4" y="1059" width="18" height="14" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="1174.4" y="1070" font-size="11" font-weight="400" fill="#475569" text-anchor="start">serves both companies</text>
+</svg>

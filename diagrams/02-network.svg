@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 1122" width="1480" height="1122" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="m0-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#0d9488"/></marker><marker id="m0-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#0d9488"/></marker><marker id="m1-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#be123c"/></marker><marker id="m1-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#be123c"/></marker><marker id="m2-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64748b"/></marker><marker id="m2-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#64748b"/></marker></defs>
+<rect width="1480" height="1122" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">Network: a routing domain, a firewall and an address block per company, on one shared transport</text>
+<text x="30" y="58" font-size="13" font-weight="400" fill="#475569" text-anchor="start">The east pair is drawn; the west regions are built the same. Every path between the companies crosses two firewalls, one per company. Pod address space is cluster-local and never routed.</text>
+<rect x="30" y="84" width="1420" height="370" rx="12" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+<text x="46" y="108" font-size="14" font-weight="700" fill="#9a3412" text-anchor="start">AWS us-east-1</text>
+<text x="1434" y="108" font-size="10.5" font-weight="400" fill="#475569" text-anchor="end">us-west-2 is built the same · one address block per company and one for shared services, in every region of each cloud</text>
+<rect x="40" y="120" width="520" height="190" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="54" y="140" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">Company A · block A</text>
+<rect x="50" y="150" width="136" height="82" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="118" y="167" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">App cells VPC</text>
+<rect x="58" y="176" width="56" height="30" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="86.0" y="194.675" font-size="10.5" font-weight="600" fill="#1e3a8a" text-anchor="middle">blue</text>
+<rect x="122" y="176" width="56" height="30" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="150.0" y="194.675" font-size="10.5" font-weight="600" fill="#14532d" text-anchor="middle">green</text>
+<text x="118" y="222" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">nodes × 3 AZ each</text>
+<rect x="194" y="150" width="100" height="82" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="244.0" y="173.1" font-size="11" font-weight="600" fill="#5b21b6" text-anchor="middle">Data VPC</text>
+<text x="244.0" y="187.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Postgres × 3 AZ</text>
+<text x="244.0" y="202.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">PgBouncer</text>
+<text x="244.0" y="216.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">internal LB</text>
+<rect x="302" y="150" width="124" height="82" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="364.0" y="173.1" font-size="11" font-weight="600" fill="#9f1239" text-anchor="middle">Entry spoke VPC</text>
+<text x="364.0" y="187.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">BIG-IP × 3 behind LB</text>
+<text x="364.0" y="202.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">management cluster</text>
+<text x="364.0" y="216.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">resolver endpoints</text>
+<rect x="434" y="150" width="116" height="82" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="492.0" y="173.1" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Online VPC</text>
+<text x="492.0" y="187.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">online cells, data</text>
+<text x="492.0" y="202.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">own prefix · own</text>
+<text x="492.0" y="216.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">TGW route table</text>
+<polyline points="118.0,238.0 118.0,250.0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<polyline points="244.0,238.0 244.0,250.0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<polyline points="364.0,238.0 364.0,250.0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<polyline points="492.0,238.0 492.0,250.0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<rect x="50" y="256" width="500" height="44" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+<text x="300.0" y="274.775" font-size="11.5" font-weight="600" fill="#115e59" text-anchor="middle">Company A's inspection and egress VPC</text>
+<text x="300.0" y="289.275" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Network Firewall + NAT · closed by default · a rule base of its own · appliance mode on its attachment</text>
+<polyline points="300.0,316.0 300.0,332.0" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<rect x="920" y="120" width="520" height="190" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="934" y="140" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">Company B · block B</text>
+<rect x="930" y="150" width="136" height="82" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="998" y="167" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">App cells VPC</text>
+<rect x="938" y="176" width="56" height="30" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="966.0" y="194.675" font-size="10.5" font-weight="600" fill="#1e3a8a" text-anchor="middle">blue</text>
+<rect x="1002" y="176" width="56" height="30" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1030.0" y="194.675" font-size="10.5" font-weight="600" fill="#14532d" text-anchor="middle">green</text>
+<text x="998" y="222" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">nodes × 3 AZ each</text>
+<rect x="1074" y="150" width="100" height="82" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1124.0" y="173.1" font-size="11" font-weight="600" fill="#5b21b6" text-anchor="middle">Data VPC</text>
+<text x="1124.0" y="187.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Postgres × 3 AZ</text>
+<text x="1124.0" y="202.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">PgBouncer</text>
+<text x="1124.0" y="216.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">internal LB</text>
+<rect x="1182" y="150" width="124" height="82" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="1244.0" y="173.1" font-size="11" font-weight="600" fill="#9f1239" text-anchor="middle">Entry spoke VPC</text>
+<text x="1244.0" y="187.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">BIG-IP × 3 behind LB</text>
+<text x="1244.0" y="202.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">management cluster</text>
+<text x="1244.0" y="216.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">resolver endpoints</text>
+<rect x="1314" y="150" width="116" height="82" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="1372.0" y="173.1" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Online VPC</text>
+<text x="1372.0" y="187.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">online cells, data</text>
+<text x="1372.0" y="202.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">own prefix · own</text>
+<text x="1372.0" y="216.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">TGW route table</text>
+<polyline points="998.0,238.0 998.0,250.0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<polyline points="1124.0,238.0 1124.0,250.0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<polyline points="1244.0,238.0 1244.0,250.0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<polyline points="1372.0,238.0 1372.0,250.0" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<rect x="930" y="256" width="500" height="44" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+<text x="1180.0" y="274.775" font-size="11.5" font-weight="600" fill="#115e59" text-anchor="middle">Company B's inspection and egress VPC</text>
+<text x="1180.0" y="289.275" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Network Firewall + NAT · closed by default · a rule base of its own · appliance mode on its attachment</text>
+<polyline points="1180.0,316.0 1180.0,332.0" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<rect x="574" y="120" width="332" height="190" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="588" y="140" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">Shared services · shared block</text>
+<rect x="584" y="150" width="312" height="48" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="740.0" y="170.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Shared-services VPC</text>
+<text x="740.0" y="185.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Infoblox members × 2 · steering listener · jump hosts</text>
+<text x="740.0" y="216" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">reaches each company on named ports: DNS, health</text>
+<text x="740.0" y="231" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">checks, administration · forwards nothing between them</text>
+<polyline points="740.0,316.0 740.0,332.0" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<rect x="40" y="338" width="1400" height="104" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+<text x="56" y="356" font-size="12" font-weight="700" fill="#115e59" text-anchor="start">Transit Gateway us-east-1 · one per region, shared · a route table per company · peered with us-west-2 on the AWS backbone</text>
+<rect x="50" y="364" width="500" height="68" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="300.0" y="387.525" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="middle">Company A's route tables</text>
+<text x="300.0" y="402.025" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">spoke table: one route, everything to A's firewall · nothing is propagated into it</text>
+<text x="300.0" y="416.525" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">the online zone has a table of its own</text>
+<rect x="930" y="364" width="500" height="68" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="1180.0" y="387.525" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="middle">Company B's route tables</text>
+<text x="1180.0" y="402.025" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">spoke table: one route, everything to B's firewall · nothing is propagated into it</text>
+<text x="1180.0" y="416.525" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">the online zone has a table of its own</text>
+<rect x="584" y="364" width="312" height="28" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="740.0" y="381.85" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Shared-services and transport tables</text>
+<text x="740" y="407" font-size="10.5" font-weight="700" fill="#9f1239" text-anchor="middle">registered flows only (§25.5)</text>
+<polyline points="556.0,414.0 924.0,414.0" fill="none" stroke="#be123c" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m1-e)" marker-start="url(#m1-s)"/>
+<text x="740" y="429" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">static routes between the two inspection attachments</text>
+<polyline points="740.0,448.0 740.0,472.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<rect x="570" y="478" width="340" height="46" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="740.0" y="497.95" font-size="12" font-weight="600" fill="#115e59" text-anchor="middle">Direct Connect gateway · one, shared</text>
+<text x="740.0" y="512.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">hosted connections · reaches the Transit Gateways of both regions</text>
+<polyline points="740,524 740,544" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round"/>
+<rect x="570" y="544" width="340" height="68" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+<text x="740.0" y="560.625" font-size="12.5" font-weight="600" fill="#115e59" text-anchor="middle">Equinix Fabric Cloud Router · one per metro</text>
+<text x="740.0" y="575.125" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">east metro for this pair, west metro for the west regions</text>
+<text x="740.0" y="589.625" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">no router of the organisation's own · BGP + BFD</text>
+<text x="740.0" y="604.125" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">one route table, with both companies' prefixes in it</text>
+<polyline points="740,612 740,630" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round"/>
+<rect x="570" y="630" width="340" height="46" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="740.0" y="649.95" font-size="12" font-weight="600" fill="#115e59" text-anchor="middle">ExpressRoute circuits · shared</text>
+<text x="740.0" y="664.45" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">two diverse circuits per metro · every hub has its own connection</text>
+<polyline points="740.0,682.0 740.0,706.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<rect x="40" y="478" width="460" height="198" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<text x="56" y="500" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Corporate network (on-premises)</text>
+<rect x="52" y="512" width="152" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="128.0" y="537.5875000000001" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">Company A</text>
+<text x="128.0" y="552.8125000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its own segments</text>
+<rect x="212" y="512" width="116" height="58" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="270.0" y="530.525" font-size="11.5" font-weight="600" fill="#115e59" text-anchor="middle">Firewall</text>
+<text x="270.0" y="545.025" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">named flows</text>
+<text x="270.0" y="559.525" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">only · it stays</text>
+<rect x="336" y="512" width="152" height="58" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="412.0" y="537.5875000000001" font-size="12" font-weight="600" fill="#0f172a" text-anchor="middle">Company B</text>
+<text x="412.0" y="552.8125000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its own segments</text>
+<text x="56" y="594" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">Each company's segments reach that company's blocks in both clouds</text>
+<text x="56" y="612" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">over the shared transport: each cloud directly, never through the other.</text>
+<text x="56" y="630" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">The Grid Master and the on-premises steering listeners are here.</text>
+<text x="56" y="648" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">The cloud firewalls do not rely on the corporate firewall.</text>
+<polyline points="506.0,578.0 564.0,578.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<polyline points="945.0,460.0 945.0,694.0" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m2-e)" marker-start="url(#m2-s)" stroke-dasharray="6 4"/>
+<text x="945" y="574" font-size="10" font-weight="400" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">IPsec VPN</text>
+<text x="945" y="588" font-size="10" font-weight="400" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">backup</text>
+<rect x="980" y="478" width="460" height="198" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="996" y="500" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">The transport is shared, so each company filters what arrives</text>
+<text x="996" y="526" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Circuits, Fabric ports and the cloud routers are one routing domain.</text>
+<text x="996" y="546" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Whatever arrives from the transport meets that company's firewall first.</text>
+<text x="996" y="566" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• That firewall admits by source: own segments, own blocks, shared services.</text>
+<text x="996" y="586" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Each region's prefixes prefer the local metro; the other is the backup.</text>
+<text x="996" y="606" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Each metro is sized for the full load.</text>
+<text x="996" y="626" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Backup: IPsec VPN, Transit Gateway ⇄ Azure VPN gateways, lower preference.</text>
+<text x="996" y="646" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Both directions of a flow cross the same firewall (no asymmetry).</text>
+<rect x="30" y="700" width="1420" height="308" rx="12" fill="#f0f9ff" stroke="#0078d4" stroke-width="2"/>
+<rect x="40" y="712" width="1400" height="104" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+<text x="56" y="730" font-size="12" font-weight="700" fill="#115e59" text-anchor="start">Azure Virtual WAN · one, shared · in each region a hub per company and a hub for shared services, routing intent on each · hub-to-hub with West US 2 on the Microsoft backbone</text>
+<rect x="50" y="738" width="500" height="68" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="300.0" y="761.525" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="middle">Company A's hub</text>
+<text x="300.0" y="776.025" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Azure Firewall on a policy of its own, with no parent policy · closed by default</text>
+<text x="300.0" y="790.525" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">ExpressRoute gateway · only company A's VNets may connect to this hub</text>
+<polyline points="300.0,822.0 300.0,840.0" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<rect x="930" y="738" width="500" height="68" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="1180.0" y="761.525" font-size="11.5" font-weight="600" fill="#0f172a" text-anchor="middle">Company B's hub</text>
+<text x="1180.0" y="776.025" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Azure Firewall on a policy of its own, with no parent policy · closed by default</text>
+<text x="1180.0" y="790.525" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">ExpressRoute gateway · only company B's VNets may connect to this hub</text>
+<polyline points="1180.0,822.0 1180.0,840.0" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<text x="740" y="751" font-size="10.5" font-weight="700" fill="#9f1239" text-anchor="middle">registered flows only (§25.5)</text>
+<polyline points="556.0,758.0 924.0,758.0" fill="none" stroke="#be123c" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m1-e)" marker-start="url(#m1-s)"/>
+<text x="740" y="773" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">hub to hub, inspected by both hubs' firewalls</text>
+<rect x="584" y="780" width="312" height="26" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+<text x="740.0" y="796.85" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Shared-services hub · a firewall of its own</text>
+<polyline points="740.0,822.0 740.0,840.0" fill="none" stroke="#0d9488" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
+<rect x="40" y="846" width="520" height="126" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="54" y="866" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">Company A · block A</text>
+<rect x="50" y="876" width="136" height="82" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="118" y="893" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">App cells VNet</text>
+<rect x="58" y="902" width="56" height="30" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="86.0" y="920.675" font-size="10.5" font-weight="600" fill="#1e3a8a" text-anchor="middle">blue</text>
+<rect x="122" y="902" width="56" height="30" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="150.0" y="920.675" font-size="10.5" font-weight="600" fill="#14532d" text-anchor="middle">green</text>
+<text x="118" y="948" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">nodes × 3 AZ each</text>
+<rect x="194" y="876" width="100" height="82" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="244.0" y="899.1" font-size="11" font-weight="600" fill="#5b21b6" text-anchor="middle">Data VNet</text>
+<text x="244.0" y="913.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Postgres × 3 AZ</text>
+<text x="244.0" y="928.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">PgBouncer</text>
+<text x="244.0" y="942.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">internal LB</text>
+<rect x="302" y="876" width="124" height="82" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="364.0" y="899.1" font-size="11" font-weight="600" fill="#9f1239" text-anchor="middle">Entry spoke VNet</text>
+<text x="364.0" y="913.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">BIG-IP × 3 behind LB</text>
+<text x="364.0" y="928.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">management cluster</text>
+<text x="364.0" y="942.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">resolver endpoints</text>
+<rect x="434" y="876" width="116" height="82" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="492.0" y="899.1" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Online VNet</text>
+<text x="492.0" y="913.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">online cells, data</text>
+<text x="492.0" y="928.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">own prefix · joins</text>
+<text x="492.0" y="942.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">the company's hub</text>
+<rect x="920" y="846" width="520" height="126" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="934" y="866" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">Company B · block B</text>
+<rect x="930" y="876" width="136" height="82" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="998" y="893" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">App cells VNet</text>
+<rect x="938" y="902" width="56" height="30" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="966.0" y="920.675" font-size="10.5" font-weight="600" fill="#1e3a8a" text-anchor="middle">blue</text>
+<rect x="1002" y="902" width="56" height="30" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1030.0" y="920.675" font-size="10.5" font-weight="600" fill="#14532d" text-anchor="middle">green</text>
+<text x="998" y="948" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">nodes × 3 AZ each</text>
+<rect x="1074" y="876" width="100" height="82" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1124.0" y="899.1" font-size="11" font-weight="600" fill="#5b21b6" text-anchor="middle">Data VNet</text>
+<text x="1124.0" y="913.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Postgres × 3 AZ</text>
+<text x="1124.0" y="928.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">PgBouncer</text>
+<text x="1124.0" y="942.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">internal LB</text>
+<rect x="1182" y="876" width="124" height="82" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="1244.0" y="899.1" font-size="11" font-weight="600" fill="#9f1239" text-anchor="middle">Entry spoke VNet</text>
+<text x="1244.0" y="913.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">BIG-IP × 3 behind LB</text>
+<text x="1244.0" y="928.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">management cluster</text>
+<text x="1244.0" y="942.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">resolver endpoints</text>
+<rect x="1314" y="876" width="116" height="82" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="1372.0" y="899.1" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Online VNet</text>
+<text x="1372.0" y="913.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">online cells, data</text>
+<text x="1372.0" y="928.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">own prefix · joins</text>
+<text x="1372.0" y="942.6" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">the company's hub</text>
+<rect x="574" y="846" width="332" height="126" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="588" y="866" font-size="12" font-weight="700" fill="#0f172a" text-anchor="start">Shared services · shared block</text>
+<rect x="584" y="876" width="312" height="48" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="740.0" y="896.6" font-size="11" font-weight="600" fill="#0f172a" text-anchor="middle">Shared-services VNet</text>
+<text x="740.0" y="911.1" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Infoblox members × 2 · steering listener · jump hosts</text>
+<text x="740.0" y="942" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">reaches each company on named ports: DNS, health</text>
+<text x="740.0" y="957" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">checks, administration · forwards nothing between them</text>
+<text x="46" y="994" font-size="14" font-weight="700" fill="#075985" text-anchor="start">Azure East US 2</text>
+<text x="1434" y="994" font-size="10.5" font-weight="400" fill="#475569" text-anchor="end">West US 2 is built the same · a VNet connects to one hub only, so shared services has a hub of its own: three hubs per region, six in all</text>
+<rect x="30" y="1024" width="1420" height="80" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="46" y="1046" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Routing rules</text>
+<text x="46" y="1068" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• One address plan: a block per company per region per cloud; nothing overlaps</text>
+<text x="46" y="1087" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Only node, data, entry-spoke and shared-services subnets are routed</text>
+<text x="520" y="1068" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Company to company: registered flows only, through both firewalls</text>
+<text x="520" y="1087" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Peering and private endpoints that cross companies are denied by guardrail</text>
+<text x="994" y="1068" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Online prefixes reach online prefixes and registered internal routes only</text>
+<text x="994" y="1087" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Only central IT's pipeline can attach a network or associate a route table</text>
+</svg>

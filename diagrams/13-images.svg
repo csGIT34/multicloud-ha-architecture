@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 730" width="1480" height="730" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="m0-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#0f172a"/></marker><marker id="m0-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#0f172a"/></marker><marker id="m1-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#0d9488"/></marker><marker id="m1-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#0d9488"/></marker></defs>
+<rect width="1480" height="730" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">Container images: from base image to running pod, and back again when a fix appears</text>
+<text x="30" y="58" font-size="13" font-weight="400" fill="#475569" text-anchor="start">One gate decides what may run. One list of findings says what has gone stale. One loop carries a fix to every cell.</text>
+<text x="40" y="92" font-size="11" font-weight="700" fill="#475569" text-anchor="start">BUILD AND ADMIT — SECTION 11.8</text>
+<rect x="40" y="106" width="256" height="104" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="168.0" y="139.7125" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Base catalogue</text>
+<text x="168.0" y="154.9375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">platform team</text>
+<text x="168.0" y="170.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">minimal images, a new tag per rebuild</text>
+<text x="168.0" y="185.3875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">rebuilt weekly and on a fix</text>
+<polyline points="296,158 320.0,158.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="326" y="106" width="256" height="104" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="454.0" y="139.7125" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Application build</text>
+<text x="454.0" y="154.9375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">from a catalogue base</text>
+<text x="454.0" y="170.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">GitHub Actions, short-lived runner</text>
+<text x="454.0" y="185.3875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">build attestation</text>
+<polyline points="582,158 606.0,158.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="612" y="106" width="256" height="104" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="740.0" y="139.7125" font-size="13" font-weight="600" fill="#9f1239" text-anchor="middle">Promotion gate</text>
+<text x="740.0" y="154.9375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">provenance · bill of materials</text>
+<text x="740.0" y="170.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">vulnerability scan · secrets</text>
+<text x="740.0" y="185.3875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">then the signature</text>
+<polyline points="868,158 892.0,158.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="898" y="106" width="256" height="104" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="1026.0" y="139.7125" font-size="13" font-weight="600" fill="#5b21b6" text-anchor="middle">Registries</text>
+<text x="1026.0" y="154.9375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">ECR and ACR, per company</text>
+<text x="1026.0" y="170.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">tags cannot be overwritten</text>
+<text x="1026.0" y="185.3875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">only promotion can push</text>
+<polyline points="1154,158 1178.0,158.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="1184" y="106" width="256" height="104" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1312.0" y="139.7125" font-size="13" font-weight="600" fill="#1e3a8a" text-anchor="middle">Clusters</text>
+<text x="1312.0" y="154.9375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">admission: own registry</text>
+<text x="1312.0" y="170.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">and the signature</text>
+<text x="1312.0" y="185.3875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">deployed by digest</text>
+<text x="40" y="262" font-size="11" font-weight="700" fill="#475569" text-anchor="start">WATCH — ONE LIST OF FINDINGS</text>
+<rect x="40" y="276" width="1400" height="84" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+<text x="740.0" y="298.97499999999997" font-size="14" font-weight="600" fill="#115e59" text-anchor="middle">Wiz</text>
+<text x="740.0" y="314.92499999999995" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">re-evaluates every stored image as new vulnerabilities are published · keeps an inventory of what runs in every cluster of both clouds</text>
+<text x="740.0" y="330.87499999999994" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">its runtime sensor reports whether the vulnerable package is actually loaded · findings carry company, team, service, tier and cell</text>
+<text x="740.0" y="346.82499999999993" font-size="11" font-weight="400" fill="#475569" text-anchor="middle">shared by both companies · scanning runs in the Wiz Outpost, an account and a subscription of its own under shared services</text>
+<polyline points="1026,210 1026.0,270.0" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m1-e)" stroke-dasharray="5 4"/>
+<polyline points="1312,210 1312.0,270.0" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m1-e)" stroke-dasharray="5 4"/>
+<polyline points="740,276 740.0,216.0" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m1-e)" stroke-dasharray="5 4"/>
+<text x="750" y="248" font-size="10.5" font-weight="400" fill="#115e59" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">scan at the gate</text>
+<text x="186" y="412" font-size="11" font-weight="700" fill="#475569" text-anchor="start">RESPOND — EACH KIND OF IMAGE BY ITS OWN PATH, THE DEADLINES APPLY TO ALL</text>
+<rect x="40" y="426" width="256" height="104" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+<text x="168.0" y="459.71250000000003" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Are we affected?</text>
+<text x="168.0" y="474.93750000000006" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">package → images → workloads</text>
+<text x="168.0" y="490.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">→ cells → owning teams</text>
+<text x="168.0" y="505.38750000000005" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">target: 15 minutes</text>
+<polyline points="296,478 320.0,478.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="326" y="426" width="256" height="104" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="454.0" y="459.71250000000003" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Base image rebuilt</text>
+<text x="454.0" y="474.93750000000006" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">weekly, or triggered</text>
+<text x="454.0" y="490.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">by a finding with a fix</text>
+<text x="454.0" y="505.38750000000005" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">new tag and digest published</text>
+<polyline points="582,478 606.0,478.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="612" y="426" width="256" height="104" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="740.0" y="459.71250000000003" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Pull request everywhere</text>
+<text x="740.0" y="474.93750000000006" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">in every repository on that base</text>
+<text x="740.0" y="490.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">raised by Renovate</text>
+<text x="740.0" y="505.38750000000005" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">merged when tests pass</text>
+<polyline points="868,478 892.0,478.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="898" y="426" width="256" height="104" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="1026.0" y="459.71250000000003" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Ordinary pipeline</text>
+<text x="1026.0" y="474.93750000000006" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">build, gate, sign</text>
+<text x="1026.0" y="490.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">canary, cell by cell</text>
+<text x="1026.0" y="505.38750000000005" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">sections 8 and 12</text>
+<polyline points="1154,478 1178.0,478.0" fill="none" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<rect x="1184" y="426" width="256" height="104" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="1312.0" y="459.71250000000003" font-size="13" font-weight="600" fill="#14532d" text-anchor="middle">Fixed everywhere</text>
+<text x="1312.0" y="474.93750000000006" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">measured from the moment</text>
+<text x="1312.0" y="490.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a fix existed</text>
+<text x="1312.0" y="505.38750000000005" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">reported per team</text>
+<polyline points="168,360 168.0,420.0" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round" marker-end="url(#m1-e)"/>
+<text x="40" y="582" font-size="11" font-weight="700" fill="#475569" text-anchor="start">DEADLINES — PROPOSED · THE CLOCK STARTS WHEN A FIX IS AVAILABLE</text>
+<rect x="40" y="596" width="338" height="76" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="209.0" y="623.15" font-size="12.5" font-weight="600" fill="#9f1239" text-anchor="middle">Emergency: 48 hours</text>
+<text x="209.0" y="638.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">exploited or exploitable, in anything running;</text>
+<text x="209.0" y="653.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pages security when it appears</text>
+<rect x="394" y="596" width="338" height="76" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="563.0" y="630.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Critical: 7 days</text>
+<text x="563.0" y="645.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">critical severity, fix available</text>
+<rect x="748" y="596" width="338" height="76" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="917.0" y="630.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">High: 30 days</text>
+<text x="917.0" y="645.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">high severity, fix available</text>
+<rect x="1102" y="596" width="338" height="76" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+<text x="1271.0" y="623.15" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">Never at pod start</text>
+<text x="1271.0" y="638.375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a new CVE must not stop a cell scaling;</text>
+<text x="1271.0" y="653.6" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">a missed deadline blocks promotion instead</text>
+<text x="40" y="704" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Exceptions are written down, approved by security and expire. Nodes are replaced, never patched in place.</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 624" width="1480" height="624" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="m0-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#be123c"/></marker><marker id="m0-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#be123c"/></marker><marker id="m1-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#64748b"/></marker><marker id="m1-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#64748b"/></marker><marker id="m2-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#0d9488"/></marker><marker id="m2-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#0d9488"/></marker><marker id="m3-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#2563eb"/></marker><marker id="m3-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#2563eb"/></marker><marker id="m4-e" refX="4" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#16a34a"/></marker><marker id="m4-s" refX="6" viewBox="0 0 10 10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M10,1 L0,5 L10,9 z" fill="#16a34a"/></marker></defs>
+<rect width="1480" height="624" fill="#ffffff"/>
+<text x="30" y="36" font-size="21" font-weight="700" fill="#0f172a" text-anchor="start">Entry path: how a client finds and reaches the service</text>
+<text x="30" y="58" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Infoblox and the steering engine are shared by both companies and only answer DNS questions. Application traffic flows client → that company's regional BIG-IP → its cluster, on private addresses.</text>
+<text x="40" y="98" font-size="11" font-weight="700" fill="#475569" text-anchor="start">NAME RESOLUTION — SHARED: ONE GRID AND ONE STEERING ENGINE SERVE BOTH COMPANIES, WITH ZONES AND WIDE IPS PER COMPANY</text>
+<rect x="40" y="110" width="200" height="84" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="140.0" y="133.7125" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Internal client</text>
+<text x="140.0" y="148.9375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">on company A's corporate</text>
+<text x="140.0" y="164.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">segments, or one of its</text>
+<text x="140.0" y="179.3875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">workloads in either cloud</text>
+<rect x="420" y="110" width="260" height="84" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="550.0" y="133.7125" font-size="13" font-weight="600" fill="#9f1239" text-anchor="middle">Infoblox Grid member · shared</text>
+<text x="550.0" y="148.9375" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">nearest: on-premises, or the region's</text>
+<text x="550.0" y="164.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">shared-services segment</text>
+<text x="550.0" y="179.3875" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">app name is a CNAME into the gslb zone</text>
+<rect x="900" y="110" width="300" height="84" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="1050.0" y="141.32500000000002" font-size="13" font-weight="600" fill="#9f1239" text-anchor="middle">F5 DNS listener (BIG-IP VE) · shared</text>
+<text x="1050.0" y="156.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">any of: four shared-services segments + on-prem</text>
+<text x="1050.0" y="171.775" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">two sync groups · wide IP, one pool per geography</text>
+<rect x="1250" y="110" width="200" height="84" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="1350.0" y="141.32500000000002" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Steering</text>
+<text x="1350.0" y="156.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">nearest healthy region</text>
+<text x="1350.0" y="171.775" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">ratio keeps both clouds loaded</text>
+<polyline points="240,138 414.0,138.0" fill="none" stroke="#be123c" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<text x="330" y="130" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">① DNS query for the app name</text>
+<polyline points="680,138 894.0,138.0" fill="none" stroke="#be123c" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)"/>
+<text x="790" y="130" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">② gslb zone is delegated</text>
+<polyline points="900,168 686.0,168.0" fill="none" stroke="#be123c" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)" stroke-dasharray="5 3"/>
+<polyline points="420,168 246.0,168.0" fill="none" stroke="#be123c" stroke-width="2" stroke-linejoin="round" marker-end="url(#m0-e)" stroke-dasharray="5 3"/>
+<text x="790" y="186" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">③ a regional BIG-IP address</text>
+<text x="330" y="186" font-size="10.5" font-weight="600" fill="#9f1239" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">③ answer · TTL 30 s</text>
+<polyline points="1200,152 1250,152" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<text x="300" y="328" font-size="11" font-weight="700" fill="#475569" text-anchor="start">TRAFFIC — PER COMPANY: COMPANY A'S OWN FRONT END AND CELLS</text>
+<rect x="300" y="340" width="210" height="84" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+<text x="405.0" y="371.325" font-size="13" font-weight="600" fill="#115e59" text-anchor="middle">Internal L4 load balancer</text>
+<text x="405.0" y="386.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">internal NLB / Azure Standard LB</text>
+<text x="405.0" y="401.775" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">its private address is answer ③</text>
+<rect x="600" y="340" width="250" height="84" rx="8" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+<text x="725.0" y="371.325" font-size="13" font-weight="600" fill="#9f1239" text-anchor="middle">BIG-IP VE × 3 (one per zone)</text>
+<text x="725.0" y="386.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">TLS · SNAT · optional WAF</text>
+<text x="725.0" y="401.775" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">pool ratio decides blue / green</text>
+<rect x="950" y="318" width="230" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1065.0" y="343.9375" font-size="13" font-weight="600" fill="#1e3a8a" text-anchor="middle">blue cluster ingress</text>
+<text x="1065.0" y="359.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">internal L4 LB → Envoy Gateway</text>
+<rect x="950" y="392" width="230" height="58" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1065.0" y="417.9375" font-size="13" font-weight="600" fill="#14532d" text-anchor="middle">green cluster ingress</text>
+<text x="1065.0" y="433.1625" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">internal L4 LB → Envoy Gateway</text>
+<rect x="1270" y="340" width="180" height="84" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<text x="1360.0" y="371.325" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">App pods</text>
+<text x="1360.0" y="386.55" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">HTTPRoute is owned</text>
+<text x="1360.0" y="401.775" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">by the app team</text>
+<polyline points="140,194 140,382 294.0,382.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" marker-end="url(#m2-e)"/>
+<text x="152" y="290" font-size="10.5" font-weight="600" fill="#115e59" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">④ HTTPS over Direct Connect / ExpressRoute</text>
+<polyline points="510,382 594.0,382.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" marker-end="url(#m2-e)"/>
+<text x="555" y="373" font-size="11" font-weight="700" fill="#115e59" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">⑤</text>
+<polyline points="850,372 944.2,350.3" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m3-e)"/>
+<text x="896" y="350" font-size="10.5" font-weight="700" fill="#1e3a8a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">⑥ ratio 100</text>
+<polyline points="850,394 944.2,417.5" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m4-e)" stroke-dasharray="4 3"/>
+<text x="896" y="424" font-size="10.5" font-weight="700" fill="#14532d" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">ratio 0</text>
+<polyline points="1180,349 1264.2,370.5" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m3-e)"/>
+<text x="1225" y="350" font-size="11" font-weight="700" fill="#1e3a8a" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">⑦</text>
+<polyline points="1180,419 1264.2,395.6" fill="none" stroke="#16a34a" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#m4-e)" stroke-dasharray="4 3"/>
+<polyline points="774.8,336.3 955.2,197.7" fill="none" stroke="#be123c" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)" stroke-dasharray="3 3"/>
+<text x="880" y="282" font-size="10.5" font-weight="400" fill="#9f1239" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">health: HTTPS monitor from the shared-services segment, through the front-end address</text>
+<text x="405" y="442" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">cloud-native · private address only</text>
+<text x="725" y="442" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">EC2 / Azure VMs in company A's entry spoke</text>
+<text x="1065" y="470" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">BIG-IP monitors /healthz/serve on each color</text>
+<text x="1360" y="444" font-size="10" font-weight="400" fill="#475569" text-anchor="middle">Linkerd mTLS, gateway to pods</text>
+<rect x="40" y="494" width="453" height="108" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="56" y="518" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Not in the traffic path</text>
+<text x="56" y="541" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Infoblox and F5 DNS answer DNS only. If every F5 DNS listener</text>
+<text x="56" y="560" font-size="11" font-weight="400" fill="#475569" text-anchor="start">failed, established sessions keep flowing, and static records</text>
+<text x="56" y="579" font-size="11" font-weight="400" fill="#475569" text-anchor="start">in Infoblox restore new lookups.</text>
+<rect x="513" y="494" width="453" height="108" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="529" y="518" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Two different clocks</text>
+<text x="529" y="541" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Region choice is DNS: bound by the 30 s TTL and by client caches.</text>
+<text x="529" y="560" font-size="11" font-weight="400" fill="#475569" text-anchor="start">Color choice is the BIG-IP pool ratio: it applies to the next</text>
+<text x="529" y="579" font-size="11" font-weight="400" fill="#475569" text-anchor="start">connection, so cutover and rollback do not wait for DNS.</text>
+<rect x="986" y="494" width="453" height="108" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+<text x="1002" y="518" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">No single home, and no shared front end</text>
+<text x="1002" y="541" font-size="11" font-weight="400" fill="#475569" text-anchor="start">F5 DNS listeners run in all four cloud regions and on-prem as</text>
+<text x="1002" y="560" font-size="11" font-weight="400" fill="#475569" text-anchor="start">two sync groups, and any one can answer. The BIG-IPs, the load</text>
+<text x="1002" y="579" font-size="11" font-weight="400" fill="#475569" text-anchor="start">balancer and the cells behind them belong to one company.</text>
+</svg>
