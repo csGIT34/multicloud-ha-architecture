@@ -9,7 +9,7 @@
 #     that needs approval (pilot test 2)
 #
 # What it does not do: it does not switch anyone's sign-in from Okta to Entra.
-# That is staged-rollout.sh, a separate and deliberate step.
+# That is the identity team's step (staged rollout), and nothing here does it.
 
 terraform {
   required_version = ">= 1.6"
@@ -41,7 +41,7 @@ locals {
 
 resource "azuread_group" "pilot" {
   display_name     = "lab-l5-entra-pilot"
-  description      = "Identity pilot (L5). Members sign in at Entra directly once staged rollout is enabled for this group."
+  description      = "Identity pilot (L5). Members sign in at Entra directly once the identity team enables staged rollout for this group."
   security_enabled = true
   members          = var.pilot_member_object_ids
 }

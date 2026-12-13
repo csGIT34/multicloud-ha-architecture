@@ -13,8 +13,9 @@ The exit tests in §11.4, each run twice: once as today (Okta in front), once wi
 | File | Does | Touches |
 |---|---|---|
 | `main.tf` | The pilot group; a Conditional Access policy for it on the Azure management and AKS applications, **report-only by default**; one role-assignable elevation group with one-hour activation and an approver | Creates four objects. Changes nobody's sign-in |
-| `staged-rollout.sh` | Turns Microsoft's staged rollout on or off for the pilot group | **`enable` changes where the pilot members sign in.** It lists them and asks first |
-| `RECORD.md` | The nine tests, a row per run | Nothing |
+| `RECORD.md` | The nine tests, a row per run. An empty sheet | Nothing |
+
+**Not here, on purpose:** the step that moves the pilot group's sign-in from Okta to Entra. That is Microsoft's staged rollout for password hash synchronisation, it changes where real people sign in, and it is the identity team's to perform and to reverse. Nothing in this folder does it.
 
 ## Conditions, from Microsoft's documentation (§11.4)
 
@@ -28,11 +29,11 @@ The exit tests in §11.4, each run twice: once as today (Okta in front), once wi
 1. **Okta run first**, before anything here is applied. Fill the "Okta in front" column of `RECORD.md`. Nothing has changed yet, so this is the baseline.
 2. `terraform apply`. The access policy is report-only: it records what it would do and blocks nobody.
 3. Every pilot member registers a passkey in Entra.
-4. `./staged-rollout.sh enable <pilot group id>`.
+4. **The identity team enables staged rollout for the pilot group.**
 5. Check the access policy's report-only results in the sign-in logs for a day. Then `terraform apply -var access_policy_state=enabled`.
 6. Assign the elevation group the admin role on the pilot's AKS cluster and Azure subscription.
 7. **Entra run.** Fill the second column.
-8. `./staged-rollout.sh disable <pilot group id>` and `terraform destroy`, unless the identity team decides to keep the pilot running.
+8. The identity team removes the staged rollout; then `terraform destroy`, unless the identity team decides to keep the pilot running.
 
 ```sh
 terraform init
@@ -55,7 +56,7 @@ Setting up the sandbox's identity source is done in the two consoles and is not 
 ## Needs
 
 - Entra ID P2 for the pilot users (held, as part of E5).
-- An account that can create Conditional Access policies and role-assignable groups, and one that can manage staged rollout.
+- An account that can create Conditional Access policies and role-assignable groups.
 - A break-glass group to exclude. Do not enforce the policy without one.
 
 ## If it fails, or the identity team declines

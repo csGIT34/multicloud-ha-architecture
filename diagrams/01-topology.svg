@@ -198,7 +198,7 @@
 <text x="1115" y="688" font-size="10" font-weight="400" fill="#5b21b6" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">async</text>
 <polyline points="691.0,831.0 789.0,831.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
 <polyline points="740,835 740,892" fill="none" stroke="#0d9488" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="2 3"/>
-<text x="740" y="906" font-size="11.5" font-weight="600" fill="#115e59" text-anchor="middle">Cloud to cloud: Direct Connect ⇄ ExpressRoute joined on Equinix Fabric Cloud Router in two metros (shared transport) · IPsec VPN as backup path (BGP)</text>
+<text x="740" y="906" font-size="11.5" font-weight="600" fill="#115e59" text-anchor="middle">Cloud to cloud: Direct Connect ⇄ ExpressRoute joined on Equinix Fabric Cloud Router in two metros (shared transport) · IPsec VPN until Direct Connect is live (BGP)</text>
 <rect x="30" y="924" width="1420" height="122" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
 <text x="46" y="946" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">Platform services — one code base builds both companies' instances · each cloud keeps running and stays operable if the other is down</text>
 <rect x="44" y="958" width="222" height="76" rx="8" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>

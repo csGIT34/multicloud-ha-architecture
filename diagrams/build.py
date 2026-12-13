@@ -209,7 +209,7 @@ def topology():
     d.arrow([(685, 831), (795, 831)], color=NET, w=3, both=True)
     d.arrow([(740, 835), (740, 892)], color=NET, w=1.2, dash="2 3", head=False)
     d.text(740, 906, "Cloud to cloud: Direct Connect ⇄ ExpressRoute joined on Equinix Fabric Cloud Router in two metros (shared transport) · "
-           "IPsec VPN as backup path (BGP)", size=11.5, weight=600, fill=NET_INK)
+           "IPsec VPN until Direct Connect is live (BGP)", size=11.5, weight=600, fill=NET_INK)
 
     # platform services
     d.rect(30, 924, 1420, 122, fill=PANEL, stroke=LINE)
@@ -331,7 +331,7 @@ def network():
     d.arrow([(500, 578), (570, 578)], color=NET, w=3, both=True)
 
     d.arrow([(945, 454), (945, 700)], color=LINE, w=1.6, dash="6 4", both=True)
-    d.lines(945, 574, ["IPsec VPN", "backup"], size=10, lh=14, fill=MUTE, halo=True)
+    d.lines(945, 574, ["IPsec VPN", "bridge"], size=10, lh=14, fill=MUTE, halo=True)
     d.rect(980, 478, 460, 198, fill=PANEL, stroke=LINE)
     d.text(996, 500, "The transport is shared, so each company filters what arrives", size=12.5, weight=700, anchor="start")
     d.lines(996, 526, ["• Circuits, Fabric ports and the cloud routers are one routing domain.",
@@ -339,7 +339,7 @@ def network():
                        "• That firewall admits by source: own segments, own blocks, shared services.",
                        "• Each region's prefixes prefer the local metro; the other is the backup.",
                        "• Each metro is sized for the full load.",
-                       "• Backup: IPsec VPN, Transit Gateway ⇄ Azure VPN gateways, lower preference.",
+                       "• Before Direct Connect: IPsec VPN, Transit Gateway ⇄ Azure VPN gateways.",
                        "• Both directions of a flow cross the same firewall (no asymmetry)."],
             size=10.5, lh=20, fill=MUTE, anchor="start")
 
@@ -888,7 +888,7 @@ def trust():
     d.text(40, 732, "THE CHANGE PATH — THE MOST PRIVILEGED SYSTEM IN THE DESIGN", size=11, weight=700, fill=MUTE, anchor="start")
     y, h = 764, 92
     d.box(40, y, 190, h, "Pull request", ["signed commit", "code-owner review"], tsize=13, ssize=10.5, stroke=INK, sw=1.8)
-    d.box(290, y, 250, h, "GitHub", ["rules nobody can bypass", "provenance for every build"], tsize=13, ssize=10.5, fill=PANEL)
+    d.box(290, y, 250, h, "GitHub", ["enterprise rulesets", "provenance for every build"], tsize=13, ssize=10.5, fill=PANEL)
     d.box(600, y, 300, 42, "Runners per company and region", ["one company's and one region's credentials only"], tsize=12, ssize=10, fill=PANEL)
     d.box(600, y + 50, 300, 42, "Argo CD in each cluster", ["pulls · admission checks the signature"], tsize=12, ssize=10, fill=BLUE_BG, stroke=BLUE, tfill="#1e3a8a")
     d.box(960, y, 200, h, "Production", ["devices, cloud APIs,", "clusters"], tsize=13, ssize=10.5, fill=EDGE_BG)
@@ -1115,7 +1115,7 @@ def companies():
     for i, (t, sub) in enumerate(shared):
         d.box(40 + i * 236, 654, 220, 70, t, sub, tsize=12.5, ssize=10.5, fill=NET_BG, stroke=NET, tfill=NET_INK)
     d.box(40, 738, 1400, 46, "What shared tenants cannot separate",
-          ["A directory everyone can read, one forest, a few roles that span both, one relationship with each provider, one transport. Accepted, and limited as section 25.1 says."],
+          ["A directory everyone can read, one forest, a few roles that span both, one relationship with each provider, one transport. As today, and limited as section 25.1 says."],
           tsize=12.5, ssize=10.5, fill=EDGE_BG)
     d.save("11-two-companies.svg")
 

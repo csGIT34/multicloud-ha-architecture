@@ -36,7 +36,7 @@ Both Python files use the standard library only.
    ```sh
    cd dtc
    export INFOBLOX_SERVER=grid.lab.example INFOBLOX_USERNAME=...
-   ./monitors.sh app.gslb.lab.corp.example 8080
+   ./monitors.sh health.lab.corp.example 8080
    terraform init
    terraform apply \
      -var steering_zone=gslb.lab.corp.example \
@@ -83,8 +83,8 @@ For "preferred, then usable" the table in §4.4 is the expected behaviour, row b
 ## Watch for
 
 - **Where the monitors come from.** The stub's log shows each monitor's source address. The design assumes they come from the ten steering members, in the shared-services segment and on-premises (§4.8). Each source needs a firewall rule to every regional front end.
-- **The Host header and SNI the monitor sends.** The real front end routes on them.
-- **At most ten monitors per server** on DTC. Two per application will not scale as written here: record what the engine offers instead.
+- **The Host header and SNI the monitor sends.** The real front end routes on them. The design uses the platform's own health host name, not an application's.
+- **Two monitors in all, not two per application.** Health is per cell (§4.4): one serve monitor and one write monitor on each regional front end, shared by every steered name. DTC allows at most ten monitors per server, so per-application monitors would not scale; confirm that many steered names can share the two.
 
 ## If DTC fails
 

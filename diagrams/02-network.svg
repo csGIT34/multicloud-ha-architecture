@@ -127,7 +127,7 @@
 <polyline points="506.0,578.0 564.0,578.0" fill="none" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" marker-end="url(#m0-e)" marker-start="url(#m0-s)"/>
 <polyline points="945.0,460.0 945.0,694.0" fill="none" stroke="#64748b" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m2-e)" marker-start="url(#m2-s)" stroke-dasharray="6 4"/>
 <text x="945" y="574" font-size="10" font-weight="400" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">IPsec VPN</text>
-<text x="945" y="588" font-size="10" font-weight="400" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">backup</text>
+<text x="945" y="588" font-size="10" font-weight="400" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">bridge</text>
 <rect x="980" y="478" width="460" height="198" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
 <text x="996" y="500" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="start">The transport is shared, so each company filters what arrives</text>
 <text x="996" y="526" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Circuits, Fabric ports and the cloud routers are one routing domain.</text>
@@ -135,7 +135,7 @@
 <text x="996" y="566" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• That firewall admits by source: own segments, own blocks, shared services.</text>
 <text x="996" y="586" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Each region's prefixes prefer the local metro; the other is the backup.</text>
 <text x="996" y="606" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Each metro is sized for the full load.</text>
-<text x="996" y="626" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Backup: IPsec VPN, Transit Gateway ⇄ Azure VPN gateways, lower preference.</text>
+<text x="996" y="626" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Before Direct Connect: IPsec VPN, Transit Gateway ⇄ Azure VPN gateways.</text>
 <text x="996" y="646" font-size="10.5" font-weight="400" fill="#475569" text-anchor="start">• Both directions of a flow cross the same firewall (no asymmetry).</text>
 <rect x="30" y="700" width="1420" height="308" rx="12" fill="#f0f9ff" stroke="#0078d4" stroke-width="2"/>
 <rect x="40" y="712" width="1400" height="104" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>

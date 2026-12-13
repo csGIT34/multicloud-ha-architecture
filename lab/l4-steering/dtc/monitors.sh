@@ -2,7 +2,7 @@
 # Creates the two HTTP health monitors the lab pools use. The Terraform
 # provider has no resource for DTC monitors, so this goes to the Grid's API.
 #
-#   INFOBLOX_SERVER=grid.lab.example INFOBLOX_USERNAME=... ./monitors.sh app.gslb.lab.corp.example 8080
+#   INFOBLOX_SERVER=grid.lab.example INFOBLOX_USERNAME=... ./monitors.sh health.lab.corp.example 8080
 #
 # The password is read from INFOBLOX_PASSWORD, or asked for.
 #
@@ -14,7 +14,7 @@
 # Damping follows §4.4: three consecutive failures over about 30 seconds.
 set -euo pipefail
 
-host_header="${1:?host name the monitor sends, e.g. app.gslb.lab.corp.example}"
+host_header="${1:?the platform health host name the monitor sends, e.g. health.lab.corp.example}"
 port="${2:-443}"
 secure=true; [[ "$port" == 443 || "$port" == 8443 ]] || secure=false
 WAPI="${WAPI:-v2.12}"

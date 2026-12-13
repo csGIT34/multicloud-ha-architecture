@@ -106,5 +106,5 @@
 <text x="1330.0" y="716.2125" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">elevation per company</text>
 <rect x="40" y="738" width="1400" height="46" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
 <text x="740.0" y="757.7625" font-size="12.5" font-weight="600" fill="#0f172a" text-anchor="middle">What shared tenants cannot separate</text>
-<text x="740.0" y="772.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">A directory everyone can read, one forest, a few roles that span both, one relationship with each provider, one transport. Accepted, and limited as section 25.1 says.</text>
+<text x="740.0" y="772.9875000000001" font-size="10.5" font-weight="400" fill="#475569" text-anchor="middle">A directory everyone can read, one forest, a few roles that span both, one relationship with each provider, one transport. As today, and limited as section 25.1 says.</text>
 </svg>

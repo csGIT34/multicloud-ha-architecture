@@ -1,14 +1,17 @@
-# Multi-cloud HA architecture
+# A private application platform across Azure and AWS
 
-A design for a private, highly available application platform across Azure (AKS) and AWS (EKS), with PostgreSQL and blue/green cells in four US regions, for an organisation of two companies that must be kept apart.
+A proposal for a private, highly available application platform on AKS and EKS, with PostgreSQL and blue/green cells in four US regions, for an organisation of two companies that are kept apart.
 
-| | |
-|---|---|
-| [ARCHITECTURE.md](ARCHITECTURE.md) | The design, in one document. Start with its decision summary |
-| [BRIEF.md](BRIEF.md) | Three pages for central IT, security and identity: what is asked of them |
-| [lab/](lab/README.md) | Starter code for the first five lab tests of phase 0 |
-| [diagrams/](diagrams/) | The thirteen diagrams, and `build.py`, which generates them |
+**Status:** a proposal for review. Not reviewed inside the organisation. Nothing in it has been lab-tested.
 
-**Status:** draft for review. Nothing in the design has been lab-tested; §17.2 of the design is the plan for that.
+| Read | For | Length |
+|---|---|---|
+| [PROPOSAL.md](PROPOSAL.md) | A manager deciding whether to back it | One page |
+| [BRIEF.md](BRIEF.md) | Central IT, security and identity: what is asked of them and where it leads | Three pages |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | The design. Approvers need its decision summary and first section; each later section is reference for one specialist | Long |
+| [diagrams/](diagrams/) | The thirteen diagrams used in the design | |
+| [notes/separation-background.md](notes/separation-background.md) | Compliance: an engineer's reading of published separation rules, used to choose defaults. Not advice, and not a claim that the design meets any rule | Two pages |
+
+`lab/` holds unrun starter code for the first five lab tests. It illustrates the lab plan in §17.2 of the design and is not part of what is being asked for.
 
 To rebuild the diagrams: `python3 diagrams/build.py`.

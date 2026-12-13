@@ -1,5 +1,5 @@
 output "pilot_group_object_id" {
-  description = "Pass this to staged-rollout.sh."
+  description = "The group the identity team enables staged rollout for."
   value       = azuread_group.pilot.object_id
 }
 
